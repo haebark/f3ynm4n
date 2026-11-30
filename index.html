@@ -1641,7 +1641,7 @@ async function loadNowRunning() {
     const container = document.getElementById('now-running-banners');
     if (!container) return;
     container.innerHTML = series.map(s => `
-      <a href="${s.href}" class="series-banner-item" style="background:${s.color};">
+      <a href="${['misik-1.html', 'misik_1.html', 'misik_index.html'].includes(String(s.href).replace(/^\//, '')) ? 'misik_index.html' : s.href}" class="series-banner-item" style="background:${s.color};">
         <div class="series-banner-num">${s.num}</div>
         <div class="series-banner-title">${s.title}</div>
         <div class="series-banner-desc">${s.desc}</div>
@@ -1651,7 +1651,7 @@ async function loadNowRunning() {
     // 실패 시 기본값 폴백
     const container = document.getElementById('now-running-banners');
     if (container) container.innerHTML = `
-      <a href="misik-1.html" class="series-banner-item" style="background:#d97706;">
+      <a href="misik_index.html" class="series-banner-item" style="background:#d97706;">
         <div class="series-banner-num">Series 01</div>
         <div class="series-banner-title">미식의 나라</div>
         <div class="series-banner-desc">전 6편 완결 · epilogue 포함</div>

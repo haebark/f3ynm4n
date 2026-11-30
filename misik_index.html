@@ -1,233 +1,94 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-  <!-- OG / SEO -->
-  <meta name="description" content="음식을 통해 문화와 역사를 읽는 미식 시리즈.">
-  <meta property="og:type" content="article">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>미식의 나라 · F3YNM4N</title>
+  <meta name="description" content="어느 나라의 음식이 더 맛있다고 말할 때, 나는 무엇을 보고 있었을까. 몇 번의 훌륭한 식사로는 그 나라의 식탁을 다 알 수 없다. 시장에서 평소에 먹는 한 끼, 낯선 음식에 품는 기대, 익숙한 재료로 새로운 맛을 만들어 내는 솜씨까지 보고 싶었다.">
+  <link rel="canonical" href="https://f3ynm4n.com/misik_index.html">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
   <meta property="og:site_name" content="F3YNM4N">
-  <meta property="og:title" content="미식의 나라 · F3YNM4N">
-  <meta property="og:description" content="음식을 통해 문화와 역사를 읽는 미식 시리즈.">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="미식의 나라">
+  <meta property="og:description" content="어느 나라의 음식이 더 맛있다고 말할 때, 나는 무엇을 보고 있었을까. 몇 번의 훌륭한 식사로는 그 나라의 식탁을 다 알 수 없다. 시장에서 평소에 먹는 한 끼, 낯선 음식에 품는 기대, 익숙한 재료로 새로운 맛을 만들어 내는 솜씨까지 보고 싶었다.">
   <meta property="og:url" content="https://f3ynm4n.com/misik_index.html">
   <meta property="og:image" content="https://f3ynm4n.com/og_default.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="미식의 나라 · F3YNM4N">
-  <meta name="twitter:description" content="음식을 통해 문화와 역사를 읽는 미식 시리즈.">
-  <meta name="twitter:image" content="https://f3ynm4n.com/og_default.png">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>미식의 나라 — 시리즈 목차</title>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--gold:#C8963E;--dark:#1a1612;--mid:#3a3530;--warm:#f5f0ea;--cream:#faf7f3;--text:#2c2822;--muted:#7a7068;--border:#d8cfc4}
-body{background:#e0d9d0;font-family:'Noto Sans KR',sans-serif;display:flex;justify-content:center;padding:40px 20px;color:var(--text);min-height:100vh}
-.page{width:820px;background:var(--cream);box-shadow:0 8px 60px rgba(0,0,0,.25)}
-
-.header-strip{background:var(--dark);padding:10px 40px;display:flex;justify-content:space-between;align-items:center}
-.section-tag{font-family:'Playfair Display',serif;font-size:11px;letter-spacing:3px;color:#aaa;text-transform:uppercase}
-.issue-tag{font-size:10px;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
-
-/* COVER HERO */
-.cover-hero{background:var(--dark);padding:60px 40px 48px;text-align:center;position:relative;overflow:hidden}
-.cover-hero::before{content:'F3YNM4N';position:absolute;font-family:'Playfair Display',serif;font-size:200px;font-weight:700;color:rgba(255,255,255,.03);top:50%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;pointer-events:none}
-.cover-label{font-size:11px;letter-spacing:4px;color:var(--gold);text-transform:uppercase;margin-bottom:14px}
-.cover-title{font-family:'Noto Serif KR',serif;font-size:64px;font-weight:900;color:#fff;letter-spacing:-2px;line-height:1.05;margin-bottom:10px}
-.cover-sub{font-family:'Playfair Display',serif;font-style:italic;font-size:18px;color:rgba(255,255,255,.5);margin-bottom:30px}
-.cover-divider{width:60px;height:2px;background:var(--gold);margin:0 auto 24px}
-.cover-desc{font-size:14px;line-height:1.9;color:rgba(255,255,255,.65);max-width:460px;margin:0 auto}
-
-/* TABLE OF CONTENTS */
-.toc-header{padding:28px 40px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px}
-.toc-header-text{font-family:'Noto Serif KR',serif;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
-.toc-header-line{flex:1;height:1px;background:var(--border)}
-
-.episode-list{padding:0 40px 32px}
-.episode-item{display:grid;grid-template-columns:56px 1fr auto;gap:0;align-items:stretch;border-bottom:1px solid var(--border);text-decoration:none;color:inherit;transition:background .15s}
-.episode-item:hover{background:var(--warm)}
-.episode-item:last-child{border-bottom:none}
-.ep-num{padding:24px 20px 24px 0;display:flex;align-items:center;justify-content:flex-end}
-.ep-num-text{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--border);line-height:1}
-.ep-body{padding:22px 20px;border-left:1px solid var(--border)}
-.ep-label{font-size:10px;font-weight:700;letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin-bottom:5px}
-.ep-title{font-family:'Noto Serif KR',serif;font-size:18px;font-weight:700;color:var(--dark);margin-bottom:6px;line-height:1.3}
-.ep-desc{font-size:12.5px;line-height:1.7;color:var(--muted)}
-.ep-keywords{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
-.ep-kw{font-size:10.5px;padding:2px 8px;background:var(--warm);border:1px solid var(--border);color:var(--mid);border-radius:1px}
-.ep-arrow{padding:24px 0 24px 20px;display:flex;align-items:center;color:var(--gold);font-size:18px;border-left:1px solid var(--border)}
-.episode-item:hover .ep-arrow{color:var(--dark)}
-
-/* COLOPHON */
-.colophon{background:var(--dark);padding:24px 40px;text-align:center}
-.colophon p{font-size:11px;color:rgba(255,255,255,.35);line-height:1.8;letter-spacing:.5px}
-.colophon strong{color:var(--gold)}
-
-/* ── MOBILE RESPONSIVE ── */
-@media (max-width: 860px) {
-  body { padding: 0; background: var(--cream); }
-  .page { width: 100%; box-shadow: none; }
-  .header-strip { padding: 10px 20px; }
-  .nav-bar { padding: 8px 16px; gap: 4px; flex-wrap: wrap; }
-  .nav-bar a { font-size: 11px; padding: 5px 10px; }
-  .hero { padding: 24px 20px 20px; }
-  .hero-inner { grid-template-columns: 1fr !important; gap: 20px; }
-  .hero-image { display: none; }
-  .hero-title { font-size: 28px !important; }
-  .hero-subtitle { font-size: 13px; }
-  .hero-right { min-height: 180px; }
-  .hero-left { padding: 28px 20px; }
-  .body-section { padding: 20px; grid-template-columns: 1fr !important; gap: 0; }
-  .body-full { grid-column: 1 !important; }
-  .drop-para { font-size: 14px; }
-  .body-para { font-size: 13px; }
-  .tier-section { padding: 20px; grid-template-columns: 1fr !important; gap: 16px; }
-  .evidence-section { padding: 20px; }
-  .evidence-grid { grid-template-columns: 1fr !important; gap: 10px; }
-  .closing-section { padding: 20px; grid-template-columns: 1fr !important; }
-  .closing-quote-box { grid-column: 1 !important; }
-  .rebuttal-section { padding: 20px; }
-  .rebuttal-grid { grid-template-columns: 1fr !important; gap: 10px; }
-  .stat-bar { grid-template-columns: 1fr 1fr 1fr; }
-  .stat-num { font-size: 24px; }
-  .compare-section { padding: 20px; overflow-x: auto; }
-  .compare-table { font-size: 11px; min-width: 500px; }
-  .psych-strip { grid-template-columns: 1fr !important; }
-  .psych-item { border-right: none !important; border-bottom: 1px solid var(--border); }
-  .psych-item:last-child { border-bottom: none; }
-  .timeline-section { padding: 20px; }
-  .platform-section { padding: 20px; }
-  .platform-center { margin: 0 20px; }
-  .platform-spokes { grid-template-columns: 1fr 1fr !important; gap: 8px; }
-  .closing-box { padding: 20px; }
-  .closing-box p { font-size: 13px; }
-  .page-footer { padding: 12px 20px; }
-  .toc-header { padding: 20px 20px 12px; }
-  .episode-list { padding: 0 16px 24px; }
-  .episode-item { grid-template-columns: 40px 1fr 32px; }
-  .ep-num-text { font-size: 22px; }
-  .ep-title { font-size: 16px; }
-  .ep-desc { font-size: 12px; }
-  .ep-keywords { gap: 4px; }
-  .ep-kw { font-size: 10px; }
-  .cover-hero { padding: 40px 20px 36px; overflow: hidden; }
-  .cover-hero::before { font-size: 80px; }
-  .cover-title { font-size: 44px; }
-  .cover-sub { font-size: 15px; }
-  .cover-desc { font-size: 13px; }
-  .colophon { padding: 20px; }
-}
+  <link rel="stylesheet" href="/assets/f3-share.css">
+  <script defer src="/assets/f3-share.js?v=2"></script>
+  <style>
+:root {color-scheme:light; --paper:#faf7f3; --ink:#302820; --muted:#65594c; --accent:#815025; --rule:#ded1c1; --serif:'Noto Serif KR','AppleMyungjo',serif}
+* {box-sizing:border-box}
+body {margin:0;background:var(--paper);color:var(--ink);font:17px/1.8 -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif;word-break:keep-all;overflow-wrap:break-word}
+a {color:inherit;text-underline-offset:.22em}
+a:focus-visible {outline:2px solid var(--accent);outline-offset:4px}
+.mast {padding:16px max(24px,calc((100% - 920px)/2));background:#241c15;color:#faf7f3;font-size:.8rem;letter-spacing:.16em}
+.mast a {text-decoration:none;font-weight:700}
+main {max-width:760px;margin:auto;padding:0 24px 64px}
+nav {display:flex;gap:22px;padding:18px 0;border-bottom:1px solid var(--rule);font-size:.88rem}
+nav [aria-current] {font-weight:700;color:var(--accent)}
+header {padding:50px 0 28px}
+h1,h2,.entry-title {font-family:var(--serif)}
+h1 {margin:0;font-size:clamp(2.3rem,6.5vw,4.05rem);line-height:1.23;letter-spacing:-.06em}
+.subtitle {margin:16px 0 0;color:var(--accent);font:600 clamp(1rem,3vw,1.3rem)/1.55 var(--serif)}
+.intro p {margin:0 0 1em}
+h2 {margin:36px 0 8px;font-size:1.4rem}
+.entries {margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.entries li {border-bottom:1px solid var(--rule)}
+.entry {display:grid;grid-template-columns:4.3rem 1fr;gap:10px;align-items:baseline;padding:14px 0;color:inherit;text-decoration:none}
+.entry:hover .entry-title {text-decoration:underline}
+.number {color:var(--accent);font-size:.8rem;font-weight:700}
+.entry-title {display:block;font-size:1.1rem;font-weight:700;line-height:1.6}
+.entry-desc {display:block;color:var(--muted);font-size:.88rem;margin-top:4px}
+.related {margin:32px 0 0;font-size:.93rem;font-weight:700;color:var(--accent)}
+@media(max-width:480px) {header {padding-top:35px}.entry {grid-template-columns:3.5rem 1fr;gap:8px}}
 </style>
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-T3YHJJJFTF"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-T3YHJJJFTF');
-</script>
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body>
-<article class="page">
-
-<div class="header-strip">
-  <span class="section-tag">Food &amp; Culture</span>
-  <span class="issue-tag">F3YNM4N · 2026</span>
-</div>
-<div style="background:var(--warm);padding:8px 40px;border-bottom:1px solid var(--border);">
-  <a href="index.html" style="font-size:10.5px;color:var(--muted);text-decoration:none;letter-spacing:.5px;">← F3YNM4N 홈으로</a>
-</div>
-
-<!-- COVER -->
-<div class="cover-hero">
-  <div class="cover-label">Special Series</div>
-  <h1 class="cover-title">미식의<br>나라</h1>
-  <p class="cover-sub">한국이 음식을 대하는 방식</p>
-  <div class="cover-divider"></div>
-  <p class="cover-desc">문명의 체급, 무서운 시장, 기대치의 심리학, 불멸의 플랫폼, 그리고 변주의 철학까지. 한국 미식의 본질을 다섯 편에 걸쳐 해부합니다.</p>
-</div>
-
-<!-- TABLE OF CONTENTS -->
-<div class="toc-header">
-  <div class="toc-header-text">차례</div>
-  <div class="toc-header-line"></div>
-</div>
-
-<div class="episode-list">
-
-  <a class="episode-item" href="misik_1.html">
-    <div class="ep-num"><span class="ep-num-text">1</span></div>
-    <div class="ep-body">
-      <div class="ep-label">미식의 나라 1</div>
-      <div class="ep-title">한국이 미식의 나라 3강에 근접한다</div>
-      <p class="ep-desc">미식 랭킹을 짜다 보니 결국 문명 체급 랭킹이랑 똑같더라. SS·S급 프레임으로 한식의 진짜 위치를 짚는다.</p>
-      <div class="ep-keywords">
-        <span class="ep-kw">문명 체급</span><span class="ep-kw">SS급·S급</span><span class="ep-kw">발효 시스템</span><span class="ep-kw">100년 암흑기</span>
-      </div>
+  <div class="mast"><a href="/" aria-label="F3YNM4N 매거진 홈">F3YNM4N</a></div>
+  <main>
+    <nav aria-label="미식의 나라 시리즈">
+      <span aria-current="page">본편</span>
+      <a href="/misik-extras.html">외전</a>
+    </nav>
+    <header>
+      <h1>미식의 나라</h1>
+      <p class="subtitle">한 나라의 음식을 어떻게 평가할까</p>
+    </header>
+    <div class="intro">
+      <p>어느 나라의 음식이 더 맛있다고 말할 때, 나는 무엇을 보고 있었을까. 몇 번의 훌륭한 식사로는 그 나라의 식탁을 다 알 수 없다. 시장에서 평소에 먹는 한 끼, 낯선 음식에 품는 기대, 익숙한 재료로 새로운 맛을 만들어 내는 솜씨까지 보고 싶었다.</p>
+      <p>처음에는 한국 음식이 세계에서 어느 자리에 있는지 궁금했다. 순서를 매기다 보니 더 오래 생각하게 된 것은 그 순서를 만든 기준이었다. 식당끼리의 경쟁은 맛을 어디까지 끌어올리는가. 우리는 이름과 가격을 알고 먹을 때 같은 맛을 느끼는가. 떡볶이가 전에 없던 양념을 만나고도 여전히 떡볶이인 까닭은 무엇인가.</p>
+      <p>다섯 편은 그 질문을 따라간 기록이다. 나라별 비교에서 시작해 시장과 손님의 입맛, 떡볶이와 밀면이 자라난 식탁으로 간다. 에필로그에서는 그렇게 살펴본 한국 음식이 세계에서 실제로 어디까지 와 있는지 다시 본다.</p>
     </div>
-    <div class="ep-arrow">→</div>
-  </a>
-
-  <a class="episode-item" href="misik_2.html">
-    <div class="ep-num"><span class="ep-num-text">2</span></div>
-    <div class="ep-body">
-      <div class="ep-label">미식의 나라 2</div>
-      <div class="ep-title">무서운 시장이 만든 미식 강국</div>
-      <p class="ep-desc">한국이 미식 강국이 된 건 유산 때문만이 아니다. 살아남기 위해 수준을 올린 시장과, 비교 기준이 생긴 소비자가 만든 구조.</p>
-      <div class="ep-keywords">
-        <span class="ep-kw">자영업 경쟁</span><span class="ep-kw">잇푸도 철수</span><span class="ep-kw">소비자 안목</span><span class="ep-kw">원산지 역전</span>
-      </div>
-    </div>
-    <div class="ep-arrow">→</div>
-  </a>
-
-  <a class="episode-item" href="misik_3.html">
-    <div class="ep-num"><span class="ep-num-text">3</span></div>
-    <div class="ep-body">
-      <div class="ep-label">미식의 나라 3</div>
-      <div class="ep-title">기대치가 맛을 만든다</div>
-      <p class="ep-desc">맛은 혀가 결정하지 않는다. 기대치가 결정한다. 베블런, 밴드왜건, 그리고 한식이 가장 단단한 이유.</p>
-      <div class="ep-keywords">
-        <span class="ep-kw">기대치 심리학</span><span class="ep-kw">베블런 효과</span><span class="ep-kw">경험 기반 평가</span><span class="ep-kw">이미지 vs 실체</span>
-      </div>
-    </div>
-    <div class="ep-arrow">→</div>
-  </a>
-
-  <a class="episode-item" href="misik_4.html">
-    <div class="ep-num"><span class="ep-num-text">4</span></div>
-    <div class="ep-body">
-      <div class="ep-label">미식의 나라 4</div>
-      <div class="ep-title">맛의 미학: 불멸의 떡볶이 플랫폼</div>
-      <p class="ep-desc">싸고 단순한 탄수화물 덩어리가 수십 년째 간식의 제왕인 이유. 떡볶이는 음식이 아니라 한국 미식의 축소판이다.</p>
-      <div class="ep-keywords">
-        <span class="ep-kw">기억의 맛</span><span class="ep-kw">분식 플랫폼</span><span class="ep-kw">무한 변주</span><span class="ep-kw">오떡순 구조</span>
-      </div>
-    </div>
-    <div class="ep-arrow">→</div>
-  </a>
-
-  <a class="episode-item" href="misik_5.html">
-    <div class="ep-num"><span class="ep-num-text">5</span></div>
-    <div class="ep-body">
-      <div class="ep-label">미식의 나라 5</div>
-      <div class="ep-title">변주의 나라, 한국이 음식을 대하는 방식</div>
-      <p class="ep-desc">원형을 지키는 데서 전통이 완성되지 않는다. 변주를 통해 더 강해지고, 더 넓어지며, 마침내 새로운 원형이 탄생한다.</p>
-      <div class="ep-keywords">
-        <span class="ep-kw">냉면·밀면</span><span class="ep-kw">떡볶이·콘치즈</span><span class="ep-kw">문화 체급</span><span class="ep-kw">변주의 철학</span>
-      </div>
-    </div>
-    <div class="ep-arrow">→</div>
-  </a>
-
-</div>
-
-<div class="colophon">
-  <p><strong>F3YNM4N</strong> · Food &amp; Culture Special Issue · 2026<br>
-  미식의 나라 시리즈 · 전 5편 완결</p>
-</div>
-
-</article>
+    <h2 id="contents">차례</h2>
+    <ol class="entries" aria-labelledby="contents">
+      <li><a class="entry" href="/misik-1.html">
+        <span class="number">01</span>
+        <span><span class="entry-title">한국이 미식의 나라 3강에 근접한다</span><span class="entry-desc">나라별 음식을 비교하며 미식을 평가할 기준을 세운다.</span></span>
+      </a></li>
+      <li><a class="entry" href="/misik-2.html">
+        <span class="number">02</span>
+        <span><span class="entry-title">무서운 시장이 만든 미식 강국</span><span class="entry-desc">치열한 경쟁과 손님의 안목은 식당의 수준을 어떻게 바꿨을까.</span></span>
+      </a></li>
+      <li><a class="entry" href="/misik-3.html">
+        <span class="number">03</span>
+        <span><span class="entry-title">기대치가 맛을 만든다</span><span class="entry-desc">한입 먹기 전에 이미 만들어지는 맛에 관하여.</span></span>
+      </a></li>
+      <li><a class="entry" href="/misik-4.html">
+        <span class="number">04</span>
+        <span><span class="entry-title">불멸의 떡볶이 플랫폼</span><span class="entry-desc">단순한 간식이 오래 사랑받고 계속 새로운 맛을 얻는 이유.</span></span>
+      </a></li>
+      <li><a class="entry" href="/misik-5.html">
+        <span class="number">05</span>
+        <span><span class="entry-title">변주의 나라, 한국이 음식을 대하는 방식</span><span class="entry-desc">밀면과 떡볶이, 콘치즈를 따라가며 음식이 새 전통을 얻는 방식을 본다.</span></span>
+      </a></li>
+      <li><a class="entry" href="/misik-epilogue.html">
+        <span class="number">에필로그</span>
+        <span><span class="entry-title">이미 올라온 나라</span><span class="entry-desc">한식이 세계에서 어디까지 와 있는지 산업과 소비의 기록으로 돌아본다.</span></span>
+      </a></li>
+    </ol>
+    <p class="related"><a href="/misik-extras.html">외전 서론과 차례 →</a></p>
+  </main>
 </body>
 </html>
