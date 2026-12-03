@@ -1025,6 +1025,66 @@ footer {
   .cat-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
+
+/* ── ARTICLE TITLE SEARCH ── */
+#recent { scroll-margin-top: 90px; }
+.article-search { margin-bottom: 24px; }
+.article-search label { display:block;font-size:13px;color:var(--off-white);margin-bottom:12px; }
+.article-search-row { display:flex;align-items:center;gap:12px; }
+.article-search-field { display:flex;align-items:center;flex:1;min-width:0;border:1px solid var(--border);background:rgba(255,255,255,.02); }
+.article-search-field:focus-within { border-color:var(--gold);box-shadow:0 0 0 1px var(--gold); }
+.article-search-icon { width:18px;height:18px;flex-shrink:0;margin-left:16px;color:var(--gold); }
+#article-title-search { width:100%;min-width:0;min-height:50px;padding:12px 14px;border:0;outline:0;background:transparent;color:var(--off-white);font:16px 'Noto Serif KR',serif;cursor:text; }
+#article-title-search::placeholder { color:#969087;font-size:13px; }
+#article-title-search::-webkit-search-cancel-button { display:none; }
+.article-search button { min-height:50px;border:1px solid var(--border);background:transparent;color:var(--gold);padding:0 20px;font:12px 'Space Mono',monospace;cursor:pointer;white-space:nowrap; }
+.article-search button:hover { background:rgba(200,150,62,.08); }
+.article-search button:focus-visible { outline:2px solid var(--gold);outline-offset:3px; }
+.article-search button:disabled { cursor:wait;opacity:.45; }
+.article-search .article-search-clear { min-height:42px;border:0;padding:0 14px;color:#c9c0b5;font-size:12px; }
+.article-search-clear[hidden] { display:none; }
+.article-search-status { margin-top:12px;min-height:20px;color:#aaa298;font-size:12px;line-height:1.6; }
+.article-search-empty { grid-column:1/-1;padding:40px 24px;border:1px solid var(--border); }
+.article-search-empty strong { color:var(--off-white);font-weight:400; }
+.article-search-empty p { margin-top:12px;color:#aaa298;font-size:13px;line-height:1.8; }
+#pagination { gap:8px!important;flex-wrap:wrap; }
+@media(max-width:768px) {
+  .article-search-row { gap:8px; }
+  .article-search button { padding:0 14px; }
+  .article-search .article-search-clear { padding:0 10px; }
+  .article-search-icon { margin-left:12px; }
+  #article-title-search { padding-left:10px;padding-right:6px; }
+  #pagination button { padding:10px 12px!important;min-height:44px; }
+}
+@media(max-width:360px) {
+  nav { gap:8px; }
+  nav a { font-size:10px;letter-spacing:0;white-space:nowrap; }
+}
+
+
+/* ── POPULAR ARTICLES ── */
+.popular-section{padding:80px 48px;border-top:1px solid var(--border);scroll-margin-top:90px}
+.popular-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:20px}
+.popular-heading .section-label{margin:0;flex:1}
+.popular-controls{display:flex;gap:8px;flex-shrink:0}
+.popular-controls button,.popular-retry{min-height:44px;padding:10px 16px;color:var(--gold);background:transparent;border:1px solid var(--border);font:11px 'Space Mono',monospace;cursor:pointer}
+.popular-controls button[aria-pressed="true"]{border-color:var(--gold);background:rgba(200,150,62,.12)}
+.popular-controls button:disabled{opacity:.45;cursor:wait}
+.popular-controls button:focus-visible,.popular-retry:focus-visible,.popular-item:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.popular-description,.popular-status{font-size:12px;line-height:1.8;color:#aaa298}
+.popular-status{margin-top:12px}
+.popular-list{padding:0;margin:24px 0 0;list-style:none}
+.popular-item{display:grid;grid-template-columns:44px 1fr auto;gap:20px;align-items:center;padding:24px 0;border-top:1px solid var(--border);text-decoration:none;color:inherit}
+.popular-item:hover{background:rgba(200,150,62,.04)}
+.popular-rank{font:20px 'Space Mono',monospace;color:var(--gold)}
+.popular-body{min-width:0}
+.popular-tag{display:block;font-size:10px;color:var(--gold-dim);letter-spacing:1px;margin-bottom:8px;overflow-wrap:anywhere}
+.popular-title{display:block;font:700 19px/1.6 'Noto Serif KR',serif;color:var(--off-white);word-break:keep-all;overflow-wrap:anywhere}
+.popular-views{font:12px 'Space Mono',monospace;color:var(--gold);white-space:nowrap}
+.popular-retry{margin-top:20px}.popular-retry[hidden]{display:none}
+@media(max-width:768px){.popular-section{padding:48px 20px}.popular-heading{gap:12px}.popular-heading .section-label{font-size:10px;letter-spacing:2px;margin-left:0}.popular-controls{gap:6px}.popular-controls button{padding:10px 12px}.popular-item{grid-template-columns:30px 1fr;column-gap:14px;row-gap:10px;padding:22px 0}.popular-rank{grid-row:1/3;align-self:start;font-size:18px;margin-top:4px}.popular-title{font-size:17px}.popular-views{grid-column:2;font-size:11px}}
+@media(max-width:640px){header{flex-wrap:wrap;row-gap:12px}header nav{width:100%;gap:6px;justify-content:space-between}header nav a{font-size:11px;letter-spacing:.4px;white-space:nowrap}.hero{padding-top:88px}#recent,.popular-section{scroll-margin-top:100px}}
+
 </style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T3YHJJJFTF"></script>
@@ -1046,7 +1106,8 @@ footer {
   <a href="#" class="logo">F3YNM4N<span>.mag</span></a>
   <nav>
     <a href="#featured">피처드</a>
-    <a href="#recent">최근 글</a>
+    <a href="#recent">글 검색</a>
+    <a href="#popular">인기 글</a>
     <a href="#categories">카테고리</a>
     <a href="#fiction">창작</a>
     <a href="#manifesto">소개</a>
@@ -1110,11 +1171,38 @@ footer {
     Recent Articles
     <span style="flex:1;height:1px;background:var(--border);display:block"></span>
   </div>
+  <form class="article-search" id="article-title-search-form" role="search" aria-label="글 제목 검색">
+    <label for="article-title-search">제목으로 글 찾기</label>
+    <div class="article-search-row">
+      <div class="article-search-field">
+        <svg class="article-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+        <input type="search" id="article-title-search" name="q" placeholder="제목의 일부를 입력하세요" autocomplete="off" enterkeyhint="search" aria-controls="recent-grid" aria-describedby="article-search-status" disabled>
+        <button type="button" class="article-search-clear" id="article-search-clear" aria-label="검색어 지우기" hidden>지우기</button>
+      </div>
+      <button type="submit" id="article-search-submit" disabled>검색</button>
+    </div>
+    <p class="article-search-status" id="article-search-status" role="status" aria-live="polite" aria-atomic="true">글 목록을 불러오는 중입니다.</p>
+  </form>
   <!-- 태그 필터 -->
   <div id="tag-filter" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px;"></div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px;" id="recent-grid"><!-- JS --></div>
   <!-- 페이지네이션 -->
   <div id="pagination" style="display:flex;align-items:center;justify-content:center;gap:24px;margin-top:48px;"></div>
+</section>
+
+<!-- POPULAR ARTICLES -->
+<section class="popular-section" id="popular" aria-label="조회수순 인기 글">
+  <div class="popular-heading">
+    <h2 class="section-label">Popular Articles</h2>
+    <div class="popular-controls" role="group" aria-label="인기 글 표시 개수">
+      <button type="button" data-popular-limit="5" aria-pressed="false" aria-controls="popular-list" disabled>TOP 5</button>
+      <button type="button" data-popular-limit="10" aria-pressed="true" aria-controls="popular-list" disabled>TOP 10</button>
+    </div>
+  </div>
+  <p class="popular-description" id="popular-description">누적 조회수 기준</p>
+  <p class="popular-status" id="popular-status" role="status" aria-live="polite">인기 글을 불러오는 중입니다.</p>
+  <ol class="popular-list" id="popular-list" aria-label="인기 글 순위"></ol>
+  <button type="button" class="popular-retry" id="popular-retry" hidden>다시 불러오기</button>
 </section>
 
 <!-- FICTION -->
@@ -1249,15 +1337,67 @@ function renderCoverlines(articles) {
 
 // 페이지네이션 상태
 let allArticles = [];
+let publishedArticles = [];
+let titleQuery = '';
+let titleSearchComposing = false;
+let recentRenderTimer;
+let pageChangeTimer;
 let fictionArticles = [];
 let currentPage = 1;
 let activeTag = null;
 const PAGE_SIZE = 6;
 
-function getFilteredArticles() {
-  if (!activeTag) return allArticles;
-  return allArticles.filter(a => (a.tag || '').split(',').map(t => t.trim()).includes(activeTag));
+function normalizeArticleTitle(value) {
+  return String(value || '').replace(/\\n|<br\s*\/?>/gi, ' ')
+    .normalize('NFKC').toLowerCase().replace(/\s+/g, '');
 }
+
+function getFilteredArticles() {
+  const query = normalizeArticleTitle(titleQuery);
+  // 검색할 때에는 창작을 포함한 전체 발행 글을 대상으로 합니다.
+  let result = query ? publishedArticles : allArticles;
+  if (activeTag) result = result.filter(a => (a.tag || '').split(',').map(t => t.trim()).includes(activeTag));
+  if (query) result = result.filter(a => normalizeArticleTitle(a.title).includes(query));
+  return result;
+}
+
+function updateTitleSearchStatus(total) {
+  const searching = Boolean(normalizeArticleTitle(titleQuery));
+  const scope = activeTag ? ` · ${activeTag} 태그` : '';
+  document.getElementById('article-search-status').textContent = searching
+    ? `검색 결과 ${total}개${scope}`
+    : `발행 글 ${publishedArticles.length}개에서 제목 일부로 검색할 수 있습니다.${scope}`;
+  document.getElementById('article-search-clear').hidden = !titleQuery;
+}
+
+function applyTitleSearch() {
+  titleQuery = document.getElementById('article-title-search').value;
+  currentPage = 1;
+  renderRecent(getFilteredArticles(), currentPage);
+}
+
+const titleSearchInput = document.getElementById('article-title-search');
+titleSearchInput.addEventListener('compositionstart', () => { titleSearchComposing = true; });
+titleSearchInput.addEventListener('compositionend', () => { titleSearchComposing = false; applyTitleSearch(); });
+titleSearchInput.addEventListener('input', event => {
+  if (!titleSearchComposing && !event.isComposing) applyTitleSearch();
+});
+document.getElementById('article-title-search-form').addEventListener('submit', event => {
+  event.preventDefault();
+  if (!titleSearchComposing) applyTitleSearch();
+});
+function clearTitleSearch() {
+  titleSearchInput.value = '';
+  applyTitleSearch();
+  titleSearchInput.focus({ preventScroll: true });
+}
+document.getElementById('article-search-clear').addEventListener('click', clearTitleSearch);
+titleSearchInput.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && !event.isComposing && !titleSearchComposing) {
+    event.preventDefault();
+    clearTitleSearch();
+  }
+});
 
 let tagFilterExpanded = false;
 const TAG_VISIBLE = 5;
@@ -1301,8 +1441,13 @@ function setTag(tag) {
 }
 
 function renderRecent(articles, page) {
+  clearTimeout(recentRenderTimer);
+  clearTimeout(pageChangeTimer);
   const total = articles.length;
   const totalPages = Math.ceil(total / PAGE_SIZE);
+  page = Math.max(1, Math.min(page, totalPages || 1));
+  currentPage = page;
+  updateTitleSearchStatus(total);
   const start = (page - 1) * PAGE_SIZE;
   const pageArticles = articles.slice(start, start + PAGE_SIZE);
 
@@ -1325,8 +1470,10 @@ function renderRecent(articles, page) {
   // 슬라이드 애니메이션
   grid.style.opacity = '0';
   grid.style.transform = 'translateX(20px)';
-  setTimeout(() => {
-    grid.innerHTML = html || '<p style="color:var(--mid);padding:32px;">아직 글이 없습니다.</p>';
+  recentRenderTimer = setTimeout(() => {
+    grid.innerHTML = html || (normalizeArticleTitle(titleQuery)
+      ? '<div class="article-search-empty"><strong>검색 결과가 없습니다.</strong><p>다른 제목이나 더 짧은 검색어를 입력해 보세요. 태그가 선택돼 있다면 ALL로 바꿔 보세요.</p></div>'
+      : '<p style="color:var(--mid);padding:32px;">아직 글이 없습니다.</p>');
     grid.style.transition = 'opacity .35s ease, transform .35s ease';
     grid.style.opacity = '1';
     grid.style.transform = 'translateX(0)';
@@ -1353,7 +1500,7 @@ function renderRecent(articles, page) {
 
   // 모바일 여부에 따라 최대 표시 페이지 수 결정
   const isMobile = window.innerWidth <= 768;
-  const MAX_PAGES = isMobile ? 5 : totalPages;
+  const MAX_PAGES = isMobile ? 3 : 7;
 
   // 현재 페이지 중심으로 window 계산
   let startPage, endPage;
@@ -1390,7 +1537,9 @@ function changePage(page, direction) {
   grid.style.opacity = '0';
   grid.style.transform = `translateX(${dir * -30}px)`;
 
-  setTimeout(() => {
+  clearTimeout(pageChangeTimer);
+  clearTimeout(recentRenderTimer);
+  pageChangeTimer = setTimeout(() => {
     currentPage = page;
     grid.style.transition = 'none';
     grid.style.transform = `translateX(${dir * 30}px)`;
@@ -1610,16 +1759,20 @@ function renderMobileCoverlines(articles) {
 }
 
 // ── 캐시 설정 ──
-const CACHE_KEY = 'f3_articles_v1';
+const CACHE_KEY = 'f3_articles_title_search_v2';
 const CACHE_TTL = 5 * 60 * 1000; // 5분
 
 function renderAll(articles) {
-  fictionArticles = articles.filter(a => a.category === 'fiction');
-  allArticles = articles.filter(a => a.category !== 'fiction');
+  publishedArticles = articles.filter(a => a.published === true);
+  articles = publishedArticles;
+  fictionArticles = publishedArticles.filter(a => a.category === 'fiction');
+  allArticles = publishedArticles.filter(a => a.category !== 'fiction');
+  titleSearchInput.disabled = false;
+  document.getElementById('article-search-submit').disabled = false;
 
   renderCoverlines(allArticles);
   renderTagFilter();
-  renderRecent(allArticles, currentPage);
+  renderRecent(getFilteredArticles(), currentPage);
   initSwipe();
   renderCategories(articles);
   renderFiction(fictionArticles);
@@ -1664,6 +1817,28 @@ async function loadNowRunning() {
   }
 }
 
+// 본문 없이 발행된 글의 목록 정보만, 서버의 응답 개수 제한을 넘겨 모두 읽습니다.
+async function fetchPublishedArticles() {
+  const result = [];
+  const fields = 'id,title,subtitle,slug,category,tag,href,cover_col,cover_title,is_featured,is_popular,is_series,series_name,series_order,created_at,published';
+  let offset = 0;
+  while (true) {
+    const res = await fetch(
+      `${SUPABASE_URL}/rest/v1/articles?select=${fields}&published=eq.true&order=created_at.desc,id.desc&limit=500&offset=${offset}`,
+      { headers: { 'apikey': SUPABASE_KEY, 'Prefer': 'count=exact' } }
+    );
+    if (!res.ok) throw new Error(`글 목록을 불러오지 못했습니다 (${res.status})`);
+    const batch = await res.json();
+    if (!Array.isArray(batch)) throw new Error('잘못된 글 목록 응답');
+    if (!batch.length) break;
+    result.push(...batch);
+    offset += batch.length;
+    const count = (res.headers.get('Content-Range') || '').match(/\/(\d+)$/);
+    if (count && offset >= Number(count[1])) break;
+  }
+  return result;
+}
+
 // ── 메인 로드 ──
 async function loadAndRender() {
   // sessionStorage 캐시 확인
@@ -1671,7 +1846,7 @@ async function loadAndRender() {
     const cached = sessionStorage.getItem(CACHE_KEY);
     if (cached) {
       const { data, ts } = JSON.parse(cached);
-      if (Date.now() - ts < CACHE_TTL) {
+      if (Array.isArray(data) && Date.now() - ts < CACHE_TTL) {
         renderAll(data);
         return;
       }
@@ -1679,11 +1854,7 @@ async function loadAndRender() {
   } catch (_) {}
 
   try {
-    const res = await fetch(
-      `${SUPABASE_URL}/rest/v1/articles?select=id,title,subtitle,slug,category,tag,href,cover_col,cover_title,is_featured,is_popular,is_series,series_name,series_order,created_at,published&published=eq.true&order=created_at.desc`,
-      { headers: { 'apikey': SUPABASE_KEY, 'Content-Type': 'application/json' } }
-    );
-    const articles = await res.json();
+    const articles = await fetchPublishedArticles();
 
     // 캐시 저장
     try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ data: articles, ts: Date.now() })); } catch (_) {}
@@ -1691,6 +1862,7 @@ async function loadAndRender() {
     renderAll(articles);
   } catch (e) {
     console.error('Supabase 로드 실패:', e);
+    document.getElementById('article-search-status').textContent = '글 목록을 불러오지 못했습니다. 새로고침해 주세요.';
     renderCategories([]);
     renderFeatured([]);
     renderFiction([]);
@@ -1699,11 +1871,87 @@ async function loadAndRender() {
   }
 }
 
+// ── 조회수순 인기 글 ──
+let popularArticles = [];
+let popularLimit = 10;
+let popularLoading = false;
+function renderPopularArticles() {
+  const list = document.getElementById('popular-list');
+  list.replaceChildren();
+  const visible = popularArticles.slice(0, popularLimit);
+  visible.forEach((article, index) => {
+    const row = document.createElement('li');
+    const link = document.createElement('a');
+    link.className = 'popular-item';
+    link.href = 'article.html?slug=' + encodeURIComponent(article.slug);
+    const rank = document.createElement('span');
+    rank.className = 'popular-rank';
+    rank.textContent = String(index + 1).padStart(2, '0');
+    rank.setAttribute('aria-hidden', 'true');
+    const body = document.createElement('span');
+    body.className = 'popular-body';
+    const tag = document.createElement('span');
+    tag.className = 'popular-tag';
+    tag.textContent = article.tag || article.category || '';
+    const title = document.createElement('span');
+    title.className = 'popular-title';
+    title.textContent = article.title.replace(/\\n|<br\s*\/?>/gi, ' ').replace(/\s+/g, ' ');
+    const views = document.createElement('span');
+    views.className = 'popular-views';
+    views.textContent = '조회 ' + article.views.toLocaleString('ko-KR');
+    body.append(tag, title);
+    link.append(rank, body, views);
+    row.append(link);
+    list.append(row);
+  });
+  document.getElementById('popular-status').textContent = visible.length
+    ? `조회수 높은 순으로 ${visible.length}개 글을 보여드립니다.`
+    : '아직 조회수가 집계된 글이 없습니다.';
+  document.querySelectorAll('[data-popular-limit]').forEach(button => {
+    button.setAttribute('aria-pressed', String(Number(button.dataset.popularLimit) === popularLimit));
+  });
+}
+async function loadPopularArticles() {
+  if (popularLoading) return;
+  popularLoading = true;
+  const status = document.getElementById('popular-status');
+  const retry = document.getElementById('popular-retry');
+  status.textContent = '인기 글을 불러오는 중입니다.';
+  retry.hidden = true;
+  document.querySelectorAll('[data-popular-limit]').forEach(button => { button.disabled = true; });
+  try {
+    const endpoint = (location.protocol === 'file:' ? 'https://f3ynm4n.com' : '') + '/api/popular-articles?limit=10';
+    const response = await fetch(endpoint, {credentials: 'omit', signal: AbortSignal.timeout(9000)});
+    if (!response.ok) throw new Error('popular_unavailable');
+    const data = await response.json();
+    if (!data || !Array.isArray(data.articles) || data.articles.length > 10 || data.articles.some(a =>
+      typeof a.slug !== 'string' || !/^[\p{L}\p{N}][\p{L}\p{N}_-]{0,159}$/u.test(a.slug) ||
+      typeof a.title !== 'string' || !Number.isSafeInteger(a.views) || a.views < 1)) throw new Error('popular_invalid');
+    popularArticles = data.articles;
+    const start = data.started_at && new Date(data.started_at);
+    document.getElementById('popular-description').textContent = start && Number.isFinite(start.valueOf())
+      ? `누적 조회수 기준 · ${start.toLocaleDateString('ko-KR')}부터 집계`
+      : '누적 조회수 기준';
+    renderPopularArticles();
+    document.querySelectorAll('[data-popular-limit]').forEach(button => { button.disabled = false; });
+  } catch {
+    document.getElementById('popular-list').replaceChildren();
+    status.textContent = '인기 글을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.';
+    retry.hidden = false;
+  } finally { popularLoading = false; }
+}
+document.querySelectorAll('[data-popular-limit]').forEach(button => button.addEventListener('click', () => {
+  popularLimit = Number(button.dataset.popularLimit);
+  renderPopularArticles();
+}));
+document.getElementById('popular-retry').addEventListener('click', loadPopularArticles);
+
 // bfcache 복원 시 재fetch 스킵, 아니면 캐시 우선 로드
 window.addEventListener('pageshow', (e) => {
   if (e.persisted) return; // bfcache에서 즉시 복원 — 아무것도 안 해도 됨
   loadAndRender();
   loadNowRunning();
+  loadPopularArticles();
 });
 
 // ─── 커스텀 커서 ───
