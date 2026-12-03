@@ -1,7 +1,8 @@
 {
   "version": 1,
   "include": [
-    "/api/article-engagement"
+    "/api/article-engagement",
+    "/api/popular-articles"
   ],
   "exclude": []
 }
