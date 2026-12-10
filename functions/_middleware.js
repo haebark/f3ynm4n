@@ -1,4 +1,4 @@
-const stylesheet = '<link rel="stylesheet" href="/assets/f3-reading.css">';
+const stylesheet = '<link rel="stylesheet" href="/assets/f3-reading.css?v=2">';
 const reader = '<script defer src="/assets/f3-reading.js"></script>';
 const home = '<script defer src="/assets/f3-home-editions.js"></script>';
 const reserved = /^(?:admin|login|auth|og|misik_index|misik-extras|sanguo-index|ai-special|misik-cover|sanguo-cover|all-articles)(?:\.html)?$/i;
