@@ -1,8 +1,5 @@
 {
   "version": 1,
-  "include": [
-    "/api/article-engagement",
-    "/api/popular-articles"
-  ],
-  "exclude": []
+  "include": ["/*"],
+  "exclude": ["/assets/*", "/favicon.svg", "/og_default.png", "/robots.txt", "/sitemap.xml", "/admin.html", "/admin", "/login.html", "/login"]
 }

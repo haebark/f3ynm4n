@@ -556,7 +556,12 @@ async function init() {
 
   // href가 있으면 해당 HTML 파일로 바로 이동 (히스토리에서 article.html 제거)
   if (article.href) {
-    history.replaceState(null, '', article.href);
+    const target = new URL(article.href, location.href);
+    const edition = new URLSearchParams(location.search).get('edition');
+    if (target.origin === location.origin) {
+      if (['ai', 'misik', 'sanguo'].includes(edition)) target.searchParams.set('edition', edition);
+      history.replaceState(null, '', target.href);
+    }
     location.href = article.href;
     return;
   }
