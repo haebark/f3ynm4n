@@ -870,8 +870,8 @@ function resetEditor() {
 function editArticle(id) {
   const a = allArticles.find(x => x.id === id);
   if (!a) return;
-  editingId = id;
   showSection('new');
+  editingId = id;
   document.getElementById('editor-title').textContent = '글 수정';
   document.getElementById('delete-btn').style.display = 'block';
   document.getElementById('f-title').value = a.title || '';
