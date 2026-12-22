@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<link rel="canonical" href="https://f3ynm4n.com/">
 <meta charset="UTF-8">
   <!-- OG / SEO -->
   <meta name="description" content="팝사이언스, 영화 비평, 경제 칼럼, 대체역사, 잡생각. 직관을 먼저 던지고 구조로 증명하는 독립 매거진.">
@@ -8,7 +9,7 @@
   <meta property="og:site_name" content="F3YNM4N">
   <meta property="og:title" content="F3YNM4N — 독립 매거진">
   <meta property="og:description" content="팝사이언스, 영화 비평, 경제 칼럼, 대체역사, 잡생각. 직관을 먼저 던지고 구조로 증명하는 독립 매거진.">
-  <meta property="og:url" content="https://f3ynm4n.com">
+  <meta property="og:url" content="https://f3ynm4n.com/">
   <meta property="og:image" content="https://f3ynm4n.com/og_default.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -1247,10 +1248,11 @@ footer {
   <div class="footer-logo">F3YNM4N</div>
   <div class="footer-copy">독립 매거진 · 1인 편집장 · 뇌전 · Merslin</div>
   <div class="footer-right">
-    <a href="about.html" class="footer-nav-link">ABOUT</a>
-    <a href="contact.html" class="footer-nav-link">CONTACT</a>
-    <a href="privacy.html" class="footer-nav-link">PRIVACY</a>
-    <a href="with-me.html" class="footer-nav-link">WITH ME COFFEE</a>
+    <a href="/all-articles" class="footer-nav-link">전체 글</a>
+    <a href="about" class="footer-nav-link">ABOUT</a>
+    <a href="contact" class="footer-nav-link">CONTACT</a>
+    <a href="privacy" class="footer-nav-link">PRIVACY</a>
+    <a href="with-me" class="footer-nav-link">WITH ME COFFEE</a>
   </div>
 </footer>
 
@@ -1271,37 +1273,46 @@ const FEATURED = {
   seriesTag: "미식의 나라 · 전 6편 완결",
   title: "변주의 나라,\n한국이 음식을\n대하는 방식",
   desc: "문명의 체급, 무서운 시장, 기대치의 심리학, 떡볶이 플랫폼, 변주의 철학, 그리고 데이터로 증명한 에필로그까지. 한국 미식의 본질을 여섯 편에 걸쳐 해부한다.",
-  href: "misik-1.html",
+  href: "misik-1",
   episodes: [
-    { num: "01", title: "한국이 미식의 나라 3강에 근접한다",     href: "misik-1.html" },
-    { num: "02", title: "무서운 시장이 만든 미식 강국",           href: "misik-2.html" },
-    { num: "03", title: "기대치가 맛을 만든다",                   href: "misik-3.html" },
-    { num: "04", title: "불멸의 떡볶이 플랫폼",                   href: "misik-4.html" },
-    { num: "05", title: "변주의 나라, 한국이 음식을 대하는 방식", href: "misik-5.html" },
-    { num: "Ep", title: "에필로그 — 이미 올라온 나라",            href: "misik-epilogue.html" },
+    { num: "01", title: "한국이 미식의 나라 3강에 근접한다",     href: "misik-1" },
+    { num: "02", title: "무서운 시장이 만든 미식 강국",           href: "misik-2" },
+    { num: "03", title: "기대치가 맛을 만든다",                   href: "misik-3" },
+    { num: "04", title: "불멸의 떡볶이 플랫폼",                   href: "misik-4" },
+    { num: "05", title: "변주의 나라, 한국이 음식을 대하는 방식", href: "misik-5" },
+    { num: "Ep", title: "에필로그 — 이미 올라온 나라",            href: "misik-epilogue" },
   ],
 };
 
 // 카테고리 설정
 const CATEGORIES = [
-  { key: "food",    name: "미식",      icon: "🍜", href: "article.html?cat=food", baseCount: 0 },
-  { key: "science", name: "팝사이언스", icon: "🌌", href: "article.html?cat=science" },
-  { key: "film",    name: "영화비평",   icon: "🎬", href: "article.html?cat=film" },
-  { key: "history", name: "대체역사",   icon: "🗺️", href: "article.html?cat=history" },
-  { key: "culture", name: "문화칼럼",   icon: "✍️", href: "article.html?cat=culture" },
-  { key: "economy", name: "경제칼럼",   icon: "📈", href: "article.html?cat=economy" },
-  { key: "misc",    name: "에세이",     icon: "💭", href: "article.html?cat=misc" },
-  { key: "sanguo",  name: "삼국지",     icon: "⚔️", href: "article.html?cat=sanguo" },
-  { key: "fiction", name: "창작",       icon: "✒️", href: "article.html?cat=fiction" },
+  { key: "food",    name: "미식",      icon: "🍜", href: "article?cat=food", baseCount: 0 },
+  { key: "science", name: "팝사이언스", icon: "🌌", href: "article?cat=science" },
+  { key: "film",    name: "영화비평",   icon: "🎬", href: "article?cat=film" },
+  { key: "history", name: "대체역사",   icon: "🗺️", href: "article?cat=history" },
+  { key: "culture", name: "문화칼럼",   icon: "✍️", href: "article?cat=culture" },
+  { key: "economy", name: "경제칼럼",   icon: "📈", href: "article?cat=economy" },
+  { key: "misc",    name: "에세이",     icon: "💭", href: "article?cat=misc" },
+  { key: "sanguo",  name: "삼국지",     icon: "⚔️", href: "article?cat=sanguo" },
+  { key: "fiction", name: "창작",       icon: "✒️", href: "article?cat=fiction" },
 ];
 
 // ═══════════════════════════════════════════════════════════════
 // 렌더링 함수들
 // ═══════════════════════════════════════════════════════════════
 
-// 글 slug → href 변환 (slug가 있으면 article.html?slug=xxx 방식)
+// 공개 글의 대표 주소를 우선 사용하고, 동적 글은 slug 경로로 연결합니다.
 function articleHref(a) {
-  return a.slug ? `article.html?slug=${a.slug}` : '#';
+  if (a.href) {
+    try {
+      const target = new URL(a.href, 'https://f3ynm4n.com/');
+      if (target.origin === 'https://f3ynm4n.com' && !target.username && !target.password) {
+        target.pathname = target.pathname.replace(/\.html$/i, '');
+        return target.pathname + target.search + target.hash;
+      }
+    } catch (_) {}
+  }
+  return a.slug ? '/article?slug=' + encodeURIComponent(a.slug) : '#';
 }
 
 function renderCoverlines(articles) {
@@ -1588,7 +1599,7 @@ function renderCategories(articles) {
     const html = CATEGORIES.map(cat => {
       const total = (counts[cat.key] || 0) + (cat.baseCount || 0);
       const count = total === 0 ? 'Coming Soon' : `${total} ARTICLE${total > 1 ? 'S' : ''}`;
-      const firstHref = cat.href || (articles.find(a => a.category === cat.key) ? `article.html?cat=${cat.key}` : '#');
+      const firstHref = cat.href || (articles.find(a => a.category === cat.key) ? `article?cat=${cat.key}` : '#');
       const hidden = (!expanded && !VISIBLE_KEYS.includes(cat.key)) ? ' style="display:none"' : '';
       return `<a href="${firstHref}" class="cat-item"${hidden}>
         <span class="cat-icon">${cat.icon}</span>
@@ -1661,7 +1672,7 @@ function renderFiction(articles) {
   }).join('');
 
   const moreLink = articles.length > 3
-    ? `<a href="article.html?cat=fiction" style="display:block;text-align:right;margin-top:20px;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:2px;color:var(--gold-dim);text-decoration:none;text-transform:uppercase;">전체 보기 (${articles.length}) →</a>`
+    ? `<a href="article?cat=fiction" style="display:block;text-align:right;margin-top:20px;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:2px;color:var(--gold-dim);text-decoration:none;text-transform:uppercase;">전체 보기 (${articles.length}) →</a>`
     : '';
 
   el.innerHTML = html + moreLink;
@@ -1794,7 +1805,7 @@ async function loadNowRunning() {
     const container = document.getElementById('now-running-banners');
     if (!container) return;
     container.innerHTML = series.map(s => `
-      <a href="${['misik-1.html', 'misik_1.html', 'misik_index.html'].includes(String(s.href).replace(/^\//, '')) ? 'misik_index.html' : s.href}" class="series-banner-item" style="background:${s.color};">
+      <a href="${['misik-1', 'misik-1.html', 'misik_1.html', 'misik_index', 'misik_index.html'].includes(String(s.href).replace(/^\//, '')) ? 'misik_index' : s.href}" class="series-banner-item" style="background:${s.color};">
         <div class="series-banner-num">${s.num}</div>
         <div class="series-banner-title">${s.title}</div>
         <div class="series-banner-desc">${s.desc}</div>
@@ -1804,12 +1815,12 @@ async function loadNowRunning() {
     // 실패 시 기본값 폴백
     const container = document.getElementById('now-running-banners');
     if (container) container.innerHTML = `
-      <a href="misik_index.html" class="series-banner-item" style="background:#d97706;">
+      <a href="misik_index" class="series-banner-item" style="background:#d97706;">
         <div class="series-banner-num">Series 01</div>
         <div class="series-banner-title">미식의 나라</div>
         <div class="series-banner-desc">전 6편 완결 · epilogue 포함</div>
       </a>
-      <a href="sanguo-index.html" class="series-banner-item" style="background:#3d4a1e;">
+      <a href="sanguo-index" class="series-banner-item" style="background:#3d4a1e;">
         <div class="series-banner-num">Series 02</div>
         <div class="series-banner-title">삼국지 인물론</div>
         <div class="series-banner-desc">2부 연재 중 · 8편</div>
@@ -1883,7 +1894,7 @@ function renderPopularArticles() {
     const row = document.createElement('li');
     const link = document.createElement('a');
     link.className = 'popular-item';
-    link.href = 'article.html?slug=' + encodeURIComponent(article.slug);
+    link.href = articleHref(publishedArticles.find(a => a.slug === article.slug) || article);
     const rank = document.createElement('span');
     rank.className = 'popular-rank';
     rank.textContent = String(index + 1).padStart(2, '0');

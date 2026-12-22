@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://f3ynm4n.com/sitemap.xml

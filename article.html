@@ -366,8 +366,8 @@ footer .nav-links a:hover { color:var(--gold); }
 <div class="cursor-ring" id="cursorRing"></div>
 
 <header>
-  <a href="f3ynm4n.html" class="logo">F3YNM4N<span>.mag</span></a>
-  <a href="f3ynm4n.html" class="header-home">← 홈으로</a>
+  <a href="/" class="logo">F3YNM4N<span>.mag</span></a>
+  <a href="/" class="header-home">← 홈으로</a>
 </header>
 
 <!-- 로딩 -->
@@ -379,7 +379,7 @@ footer .nav-links a:hover { color:var(--gold); }
 <div class="not-found" id="not-found">
   <div class="not-found-num">404</div>
   <div class="not-found-msg">글을 찾을 수 없습니다.</div>
-  <a href="f3ynm4n.html" style="font-family:'Space Mono',monospace;font-size:11px;color:var(--gold);letter-spacing:2px;text-decoration:none;margin-top:8px;">← 홈으로</a>
+  <a href="/" style="font-family:'Space Mono',monospace;font-size:11px;color:var(--gold);letter-spacing:2px;text-decoration:none;margin-top:8px;">← 홈으로</a>
 </div>
 
 <!-- 글 본문 -->
@@ -413,7 +413,7 @@ footer .nav-links a:hover { color:var(--gold); }
 <footer>
   <span class="pub">F3YNM4N · 2026</span>
   <div class="nav-links">
-    <a href="f3ynm4n.html">← 홈</a>
+    <a href="/">← 홈</a>
     <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ 위로</a>
   </div>
 </footer>
@@ -493,7 +493,32 @@ async function fetchCategory(cat) {
   return await res.json();
 }
 
+function publicArticleHref(row) {
+  if (row.href) {
+    try {
+      const target = new URL(row.href, 'https://f3ynm4n.com/');
+      if (target.origin === 'https://f3ynm4n.com') {
+        target.pathname = target.pathname.replace(/\.html$/i, '');
+        return target.pathname + target.search + target.hash;
+      }
+    } catch (_) {}
+  }
+  return '/article?slug=' + encodeURIComponent(row.slug);
+}
+function setArticleCanonical(param, value) {
+  const canonical = new URL('/article', 'https://f3ynm4n.com');
+  canonical.searchParams.set(param, value);
+  let link = document.querySelector('link[rel="canonical"]');
+  if (!link) {
+    link = document.createElement('link');
+    link.rel = 'canonical';
+    document.head.append(link);
+  }
+  link.href = canonical.href;
+}
+
 async function showCategoryList(cat) {
+  setArticleCanonical("cat", cat);
   const label = CAT_LABELS[cat] || cat;
   document.title = `${label} · F3YNM4N`;
 
@@ -516,7 +541,7 @@ async function showCategoryList(cat) {
   }
 
   const cards = articles.map(a => `
-    <a href="article.html?slug=${a.slug}"
+    <a href="${publicArticleHref(a)}"
        style="display:flex;flex-direction:column;padding:28px;border:1px solid var(--border);text-decoration:none;color:inherit;transition:background .2s;"
        onmouseover="this.style.background='rgba(200,150,62,0.04)'"
        onmouseout="this.style.background='transparent'">
@@ -560,12 +585,14 @@ async function init() {
     const edition = new URLSearchParams(location.search).get('edition');
     if (target.origin === location.origin) {
       if (['ai', 'misik', 'sanguo'].includes(edition)) target.searchParams.set('edition', edition);
-      history.replaceState(null, '', target.href);
+      // Keep the source URL until the actual navigation completes.
     }
-    location.href = article.href;
+    if (target.origin === location.origin) target.pathname = target.pathname.replace(/\.html$/i, "");
+    location.replace(target.href);
     return;
   }
 
+  setArticleCanonical("slug", slug);
   // 페이지 타이틀
   document.title = `${article.title} · F3YNM4N`;
 
@@ -608,7 +635,7 @@ async function init() {
     const series = await fetchSeries(article.series_name);
     if (series.length > 1) {
       const epHtml = series.map(ep => `
-        <a href="article.html?slug=${ep.slug}" class="series-ep ${ep.slug === slug ? 'current' : ''}">
+        <a href="${publicArticleHref(ep)}" class="series-ep ${ep.slug === slug ? 'current' : ''}">
           <span class="series-ep-num">${String(ep.series_order).padStart(2,'0')}</span>
           ${ep.title}
         </a>`).join('');
@@ -629,11 +656,11 @@ async function init() {
     const navEl = document.getElementById('article-nav');
     navEl.className = 'article-nav';
     navEl.innerHTML = `
-      ${prev ? `<a href="article.html?slug=${prev.slug}" class="article-nav-item prev">
+      ${prev ? `<a href="${publicArticleHref(prev)}" class="article-nav-item prev">
         <div class="article-nav-dir">← 이전 글</div>
         <div class="article-nav-title">${prev.title}</div>
       </a>` : '<div></div>'}
-      ${next ? `<a href="article.html?slug=${next.slug}" class="article-nav-item next">
+      ${next ? `<a href="${publicArticleHref(next)}" class="article-nav-item next">
         <div class="article-nav-dir">다음 글 →</div>
         <div class="article-nav-title">${next.title}</div>
       </a>` : '<div></div>'}
@@ -645,7 +672,7 @@ async function init() {
   const related = await fetchRelated(article.category, slug);
   if (related.length > 0) {
     const relHtml = related.map(r => `
-      <a href="article.html?slug=${r.slug}" class="related-card">
+      <a href="${publicArticleHref(r)}" class="related-card">
         <div class="related-card-tag">${r.tag}</div>
         <div class="related-card-title">${r.title}</div>
         <div class="related-card-arrow">읽기 →</div>

@@ -1,9 +1,9 @@
 (() => {
   'use strict';
   const editions = [
-    ['misik', '미식의 나라', '음식으로 읽는 사회와 문명', '/misik-cover.html', '#71371c'],
-    ['sanguo', '삼국지 인물론', '사람을 통해 읽는 조직과 권력', '/sanguo-cover.html', '#3c4d2a'],
-    ['ai', 'AI 특집', '모델에서 산업과 사람의 판단까지', '/ai-special.html', '#293e48'],
+    ['misik', '미식의 나라', '음식으로 읽는 사회와 문명', '/misik-cover', '#71371c'],
+    ['sanguo', '삼국지 인물론', '사람을 통해 읽는 조직과 권력', '/sanguo-cover', '#3c4d2a'],
+    ['ai', 'AI 특집', '모델에서 산업과 사람의 판단까지', '/ai-special', '#293e48'],
   ];
 
   function element(tag,text,className) {
@@ -32,18 +32,18 @@
   const nav = document.querySelector('body > header nav');
   const oldFeatured = nav?.querySelector('a[href="#featured"]');
   if (oldFeatured) {
-    oldFeatured.href = '/ai-special.html';
+    oldFeatured.href = '/ai-special';
     oldFeatured.textContent = '이번 호';
   }
   const search = nav?.querySelector('a[href="#recent"]');
   if (search) {
     const archive = element('a','전체 글');
-    archive.href = '/all-articles.html';
+    archive.href = '/all-articles';
     search.after(archive);
   }
 
   const heroLink = element('a',undefined,'f3-hero-issue');
-  heroLink.href = '/ai-special.html';
+  heroLink.href = '/ai-special';
   const headline = element('strong','AI가 바꾼 것, 우리가 정할 것','f3-feature-name');
   heroLink.append(element('span','이번 호 · AI 특집','f3-feature-kicker'), headline, art('ai'),
     element('span','특집 표지 →','f3-feature-link'));
@@ -52,7 +52,7 @@
     bottom.before(heroLink);
     const cta = bottom.querySelector('.cover-bottom-cta');
     if (cta) {
-      cta.href = '/ai-special.html';
+      cta.href = '/ai-special';
       cta.textContent = '이번 호 읽기 →';
     }
   } else {

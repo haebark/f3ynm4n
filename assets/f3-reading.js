@@ -6,7 +6,7 @@
     misik: ['misik-1', 'misik-2', 'misik-3', 'misik-4', 'misik-5', 'misik-epilogue', 'misik-6', 'misik-artisan', 'fine-dining', 'tofu-at-the-market'],
     sanguo: ['guo-jia', 'zhou-yu', 'jia-xu', 'sima-yi', 'cao-cao-xunyu', 'zhuge-liang', 'guan-yu-jingzhou', 'cao-cao-destiny'],
   };
-  const coverPaths = {ai: '/ai-special.html', misik: '/misik-cover.html', sanguo: '/sanguo-cover.html'};
+  const coverPaths = {ai: '/ai-special', misik: '/misik-cover', sanguo: '/sanguo-cover'};
   const slugPattern = /^[\p{L}\p{N}][\p{L}\p{N}_-]{0,159}$/u;
   const current = new URL(location.href);
   const edition = current.searchParams.get('edition');
@@ -24,11 +24,12 @@
       try {
         const target = new URL(row.href, location.origin + '/');
         if (target.origin === location.origin && target.protocol === 'https:' && !target.username && !target.password) {
+          target.pathname = target.pathname.replace(/\.html$/i, '');
           return target;
         }
       } catch { /* The article shell is the fallback for rows without a usable path. */ }
     }
-    const target = new URL('/article.html', location.origin);
+    const target = new URL('/article', location.origin);
     target.searchParams.set('slug', row.slug);
     return target;
   }
@@ -132,7 +133,7 @@
     const index = collection.indexOf(row);
     if (index < 0) return;
 
-    const back = context ? coverPaths[context] + '#contents' : '/all-articles.html#entry-' + encodeURIComponent(row.slug);
+    const back = context ? coverPaths[context] + '#contents' : '/all-articles#entry-' + encodeURIComponent(row.slug);
     const previous = collection[index-1] || (context ? {title:'특집 목차', link:back} : null);
     const next = collection[index+1] || (context ? {title:'뒤표지 · 매니페스토', link:coverPaths[context]+'#back-cover'} : null);
     const nav = element('nav', undefined, 'f3-page-turn');
@@ -175,7 +176,7 @@
       else mountTurns(articles);
     } catch {
       const status = document.getElementById('f3-archive-status') || document.getElementById('f3-edition-status');
-      if (status) status.textContent = '목록을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.';
+      if (status) status.textContent = document.querySelector('#f3-all-articles li') ? '최신 목록을 불러오지 못했습니다. 저장된 목록을 표시합니다.' : '목록을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.';
     }
   }
 

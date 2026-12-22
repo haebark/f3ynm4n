@@ -1,138 +1,478 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- 메인 -->
   <url>
     <loc>https://f3ynm4n.com/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
-
-  <!-- 개별 아티클 -->
-  <url><loc>https://f3ynm4n.com/pbgc.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/sundaeland.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/persia.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/wage_gap.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/civilization.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/tenet.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/alienoid.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/korea_ai.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/spyfamily.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/evolution.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/income_growth.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/oil_refinery.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/dilution.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/dragonball.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/wicked.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/harim.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/renaissance.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/simulation.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/us-hegemony.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/aluminum.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/tokenizer.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/sleep.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/envy.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/sign-language.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/food-security.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/rainy-park.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/payment-evolution.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/digital-trickle.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/about-feynman.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/master-condition.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/battery-life.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/margin-gap.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/chicken-empire.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/pokemon-jiwoo.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/pbgc-v62.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/goldilocks-era.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/wave-ready.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/nvidia-1kyung.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/lotr-roles.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/survival-bias.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/music-eternal.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/cutie-honey.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/barcode-alien.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/yeon-sanghoo-cinema.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/agi-flame.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/lu-bu.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-
-  <!-- 미식의 나라 시리즈 -->
-  <url><loc>https://f3ynm4n.com/misik-1.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://f3ynm4n.com/misik-2.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://f3ynm4n.com/misik-3.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://f3ynm4n.com/misik-4.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://f3ynm4n.com/misik-5.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://f3ynm4n.com/misik-epilogue.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-
-  <!-- 삼국지 인물론 시리즈 -->
-  <url><loc>https://f3ynm4n.com/sanguo-index.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://f3ynm4n.com/guo-jia.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://f3ynm4n.com/jia-xu.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://f3ynm4n.com/zhou-yu.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://f3ynm4n.com/sima-yi.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://f3ynm4n.com/cao-cao-xunyu.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://f3ynm4n.com/zhuge-liang.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://f3ynm4n.com/cao-cao-destiny.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://f3ynm4n.com/guan-yu-jingzhou.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-
-  <!-- 알고리즘 시리즈 -->
-  <url><loc>https://f3ynm4n.com/algorithm-three-masters.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/algorithm-farmer.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/algorithm-lord.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/algorithm-jester.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-
-  <!-- 현장의 문법 시리즈 -->
-  <url><loc>https://f3ynm4n.com/field-grammar-1.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/field-grammar-2.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/field-grammar-3.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-
-  <!-- ORIGIN 시리즈 -->
-  <url><loc>https://f3ynm4n.com/my-flag.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-
-  <!-- 경제 칼럼 -->
-  <url><loc>https://f3ynm4n.com/openai-ipo.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/starbucks-crack.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/ladder-game.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/gamestop-myth.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/margin-cook.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/emart-delete.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/anthropic-ipo.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/korea-japan-market.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/cheap-invoice.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/fable5-ipo.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/cola-frontier.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/testbed-korea.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/jensen-korea.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-
-  <!-- 문화 칼럼 -->
-  <url><loc>https://f3ynm4n.com/wen-yang.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/ballot-seven.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/fable-warning.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/agi-ethics.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/food-genre.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/thanos-eros.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/ghibli-illusion.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/sweet-accident.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-
-  <!-- 2026.07 발행분 -->
-  <url><loc>https://f3ynm4n.com/citypop.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/gaze-detection.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://f3ynm4n.com/fake-neutral.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-
   <url>
-    <loc>https://f3ynm4n.com/the-cost-of-going.html</loc>
+    <loc>https://f3ynm4n.com/pbgc</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/sundaeland</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/persia</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/wage_gap</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/civilization</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/tenet</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/alienoid</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/korea_ai</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/spyfamily</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/evolution</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/income_growth</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/oil_refinery</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/dilution</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/dragonball</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/wicked</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/harim</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/renaissance</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/simulation</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/us-hegemony</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/aluminum</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/tokenizer</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/sleep</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/envy</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/sign-language</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/food-security</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/rainy-park</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/payment-evolution</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/digital-trickle</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/about-feynman</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/master-condition</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/battery-life</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/margin-gap</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/pbgc-v62</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/goldilocks-era</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/wave-ready</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/nvidia-1kyung</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/lotr-roles</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/survival-bias</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/music-eternal</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/cutie-honey</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/barcode-alien</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/yeon-sanghoo-cinema</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/agi-flame</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/lu-bu</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/misik-1</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/misik-2</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/misik-3</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/misik-4</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/misik-5</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/misik-epilogue</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/sanguo-index</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/guo-jia</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/jia-xu</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/zhou-yu</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/sima-yi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/cao-cao-xunyu</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/zhuge-liang</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/cao-cao-destiny</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/guan-yu-jingzhou</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/algorithm-three-masters</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/algorithm-farmer</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/algorithm-lord</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/algorithm-jester</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/field-grammar-1</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/field-grammar-2</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/field-grammar-3</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/my-flag</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/openai-ipo</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/starbucks-crack</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/ladder-game</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/gamestop-myth</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/margin-cook</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/emart-delete</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/anthropic-ipo</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/korea-japan-market</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/cheap-invoice</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/fable5-ipo</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/cola-frontier</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/testbed-korea</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/jensen-korea</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/wen-yang</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/ballot-seven</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/agi-ethics</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/food-genre</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/thanos-eros</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/ghibli-illusion</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/sweet-accident</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/citypop</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/gaze-detection</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/fake-neutral</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/the-cost-of-going</loc>
     <lastmod>2026-11-03</lastmod>
   </url>
   <url>
-    <loc>https://f3ynm4n.com/aot-after-the-walls.html</loc>
+    <loc>https://f3ynm4n.com/aot-after-the-walls</loc>
     <lastmod>2026-11-08</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/singer-skill</loc>
   </url>
-  <url><loc>https://f3ynm4n.com/medici.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url>
+    <loc>https://f3ynm4n.com/medici</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
   <url>
     <loc>https://f3ynm4n.com/conquest-tribute</loc>
+    <lastmod>2026-11-17</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/end-of-exams</loc>
@@ -151,87 +491,189 @@
   </url>
   <url>
     <loc>https://f3ynm4n.com/spider-man-brand-new-day</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/black-sail</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/late-invoice</loc>
   </url>
-  <url><loc>https://f3ynm4n.com/misik_index.html</loc></url>
-  <url><loc>https://f3ynm4n.com/misik-extras.html</loc></url>
-  <url><loc>https://f3ynm4n.com/coffee-price-and-place</loc></url>
+  <url>
+    <loc>https://f3ynm4n.com/misik_index</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/misik-extras</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/coffee-price-and-place</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
   <url>
     <loc>https://f3ynm4n.com/orbital-data-centers</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/ramen-is-its-own-food</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/sony-future-customers</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
-  <url><loc>https://f3ynm4n.com/misik-cover.html</loc></url>
-  <url><loc>https://f3ynm4n.com/sanguo-cover.html</loc></url>
-  <url><loc>https://f3ynm4n.com/ai-special.html</loc></url>
-  <url><loc>https://f3ynm4n.com/all-articles.html</loc></url>
-  <url><loc>https://f3ynm4n.com/not-my-novel.html</loc></url>
   <url>
-    <loc>https://f3ynm4n.com/whose-judgment.html</loc>
+    <loc>https://f3ynm4n.com/misik-cover</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/sanguo-cover</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/ai-special</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/all-articles</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/not-my-novel</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/whose-judgment</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/carol-silence</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/to-me-my-x-men</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/investing-in-ai-power</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/invested-in-the-future</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/b-movie-paradox</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/hope-nahongjin-review</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
-  <!-- 공개 목록에서 누락되었던 글 (2026-12-22 대조) -->
-  <url><loc>https://f3ynm4n.com/god-of-rating</loc></url>
-  <url><loc>https://f3ynm4n.com/apple-leash</loc></url>
-  <url><loc>https://f3ynm4n.com/imax-gap</loc></url>
-  <url><loc>https://f3ynm4n.com/state-money</loc></url>
-  <url><loc>https://f3ynm4n.com/busan-heat</loc></url>
-  <url><loc>https://f3ynm4n.com/number-two-rules</loc></url>
-  <url><loc>https://f3ynm4n.com/velarium</loc></url>
-  <url><loc>https://f3ynm4n.com/korea-status</loc></url>
-  <url><loc>https://f3ynm4n.com/deepsea</loc></url>
-  <url><loc>https://f3ynm4n.com/japan-leverage</loc></url>
-  <url><loc>https://f3ynm4n.com/naerisarang</loc></url>
-  <url><loc>https://f3ynm4n.com/build-vs-serve</loc></url>
-  <url><loc>https://f3ynm4n.com/crown-price-tag</loc></url>
-  <url><loc>https://f3ynm4n.com/cheap-expiry</loc></url>
-  <url><loc>https://f3ynm4n.com/calorie-bias</loc></url>
-  <url><loc>https://f3ynm4n.com/infra-hegemony</loc></url>
-  <url><loc>https://f3ynm4n.com/rule-not-morals</loc></url>
-  <url><loc>https://f3ynm4n.com/apple-price-shift</loc></url>
-  <url><loc>https://f3ynm4n.com/trust-not-sex</loc></url>
-  <url><loc>https://f3ynm4n.com/three-clocks</loc></url>
-  <url><loc>https://f3ynm4n.com/montyhall-loss</loc></url>
-  <url><loc>https://f3ynm4n.com/placebo-brain</loc></url>
-  <url><loc>https://f3ynm4n.com/wave-arrived</loc></url>
-  <url><loc>https://f3ynm4n.com/12g-sweeter</loc></url>
-  <url><loc>https://f3ynm4n.com/climate-privilege-2</loc></url>
-  <url><loc>https://f3ynm4n.com/democracy-of-solidarity</loc></url>
-  <url><loc>https://f3ynm4n.com/climate-privilege-1</loc></url>
-  <url><loc>https://f3ynm4n.com/expansion-or-cultivation</loc></url>
-  <url><loc>https://f3ynm4n.com/expiry-date</loc></url>
-  <url><loc>https://f3ynm4n.com/peters-law</loc></url>
-  <url><loc>https://f3ynm4n.com/inner-circle</loc></url>
-  <url><loc>https://f3ynm4n.com/social-contract</loc></url>
-  <url><loc>https://f3ynm4n.com/emptiness-not-envy</loc></url>
-  <url><loc>https://f3ynm4n.com/article?slug=%EC%9A%B0%EB%A6%AC%EB%8F%99%EB%84%A4-%EC%8A%88%ED%8D%BC%EC%8A%A4%ED%83%80-%ED%8F%B4%EB%B0%B1-14</loc></url>
-  <url><loc>https://f3ynm4n.com/article?slug=%EC%9A%B0%EB%A6%AC%EB%8F%99%EB%84%A4-%EC%8A%88%ED%8D%BC%EC%8A%A4%ED%83%80-%ED%8F%B4%EB%B0%B1-13</loc></url>
-  <url><loc>https://f3ynm4n.com/article?slug=%EC%9A%B0%EB%A6%AC%EB%8F%99%EB%84%A4-%EC%8A%88%ED%8D%BC%EC%8A%A4%ED%83%80-%ED%8F%B4%EB%B0%B1-12</loc></url>
-  <url><loc>https://f3ynm4n.com/article?slug=%ED%8F%B4%EB%B0%B1-</loc></url>
+  <url>
+    <loc>https://f3ynm4n.com/god-of-rating</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/apple-leash</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/imax-gap</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/state-money</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/busan-heat</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/number-two-rules</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/velarium</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/korea-status</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/deepsea</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/japan-leverage</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/naerisarang</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/build-vs-serve</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/crown-price-tag</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/cheap-expiry</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/calorie-bias</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/infra-hegemony</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/rule-not-morals</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/apple-price-shift</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/trust-not-sex</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/three-clocks</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/montyhall-loss</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/placebo-brain</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/wave-arrived</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/12g-sweeter</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/climate-privilege-2</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/democracy-of-solidarity</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/climate-privilege-1</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/expansion-or-cultivation</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/expiry-date</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/peters-law</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/inner-circle</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/social-contract</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/emptiness-not-envy</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/article?slug=%EC%9A%B0%EB%A6%AC%EB%8F%99%EB%84%A4-%EC%8A%88%ED%8D%BC%EC%8A%A4%ED%83%80-%ED%8F%B4%EB%B0%B1-14</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/article?slug=%EC%9A%B0%EB%A6%AC%EB%8F%99%EB%84%A4-%EC%8A%88%ED%8D%BC%EC%8A%A4%ED%83%80-%ED%8F%B4%EB%B0%B1-13</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/article?slug=%EC%9A%B0%EB%A6%AC%EB%8F%99%EB%84%A4-%EC%8A%88%ED%8D%BC%EC%8A%A4%ED%83%80-%ED%8F%B4%EB%B0%B1-12</loc>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/article?slug=%ED%8F%B4%EB%B0%B1-</loc>
+  </url>
 </urlset>
