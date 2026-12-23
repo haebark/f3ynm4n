@@ -494,6 +494,8 @@ async function fetchCategory(cat) {
 }
 
 function publicArticleHref(row) {
+  const fallbackPath = ({"폴백-":"/fallback-1-1","우리동네-슈퍼스타-폴백-12":"/fallback-1-2","우리동네-슈퍼스타-폴백-13":"/fallback-1-3","우리동네-슈퍼스타-폴백-14":"/fallback-1-4"})[row.slug];
+  if (typeof fallbackPath === "string" && !row.href) return fallbackPath;
   if (row.href) {
     try {
       const target = new URL(row.href, 'https://f3ynm4n.com/');
@@ -838,7 +840,7 @@ window.addEventListener('pageshow', (e) => {
     if(!KAKAO_KEY){showToast('카카오 앱키 필요');return;}
     loadKakaoSDK(function(){
       var desc=document.querySelector('meta[name="description"]');
-      Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title||'F3YNM4N',description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.png',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});
+      Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title||'F3YNM4N',description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.jpg',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});
     });
   };
   function showToast(msg){var t=document.getElementById('f3Toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show');},2000);}

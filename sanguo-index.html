@@ -11,9 +11,9 @@
 <meta property="og:title" content="삼국지 인물론 — 천재와 권력의 기록 · F3YNM4N">
 <meta property="og:description" content="재능은 어떻게 소모되고, 조직은 왜 가장 유능한 인간을 갈아넣는가. 삼국지 8인의 기록.">
 <meta property="og:url" content="https://f3ynm4n.com/sanguo-index">
-<meta property="og:image" content="https://f3ynm4n.com/og_default.png">
+<meta property="og:image" content="https://f3ynm4n.com/og_default.jpg">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:height" content="615">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T3YHJJJFTF"></script>
@@ -119,6 +119,7 @@ footer{background:var(--bg);padding:32px 48px;border-top:1px solid var(--border)
   footer{padding:24px 20px;flex-direction:column;gap:12px;text-align:center;}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://f3ynm4n.com/sanguo-index#webpage","url":"https://f3ynm4n.com/sanguo-index","name":"삼국지 인물론 — 천재와 권력의 기록","isPartOf":{"@id":"https://f3ynm4n.com/#website"},"inLanguage":"ko"}]}</script>
 </head>
 <body>
 
@@ -300,7 +301,7 @@ footer{background:var(--bg);padding:32px 48px;border-top:1px solid var(--border)
   window.f3ToggleShare=function(){panelOpen=!panelOpen;document.getElementById('f3SharePanel').classList.toggle('open',panelOpen);};
   window.f3CopyUrl=function(){var url=location.href;navigator.clipboard.writeText(url).then(function(){showToast('URL 복사됨');}).catch(function(){var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);showToast('URL 복사됨');});panelOpen=false;document.getElementById('f3SharePanel').classList.remove('open');};
   var xLink=document.getElementById('f3ShareX');if(xLink){xLink.href='https://twitter.com/intent/tweet?text='+encodeURIComponent(document.title)+'&url='+encodeURIComponent(location.href);}
-  window.f3ShareKakao=function(){if(!KAKAO_KEY){showToast('카카오 앱키 필요');return;}loadKakaoSDK(function(){var desc=document.querySelector('meta[name="description"]');Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title,description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.png',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});});};
+  window.f3ShareKakao=function(){if(!KAKAO_KEY){showToast('카카오 앱키 필요');return;}loadKakaoSDK(function(){var desc=document.querySelector('meta[name="description"]');Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title,description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.jpg',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});});};
   function showToast(msg){var t=document.getElementById('f3Toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show');},2000);}
   document.addEventListener('click',function(e){if(!document.getElementById('f3ShareBtn').contains(e.target)){panelOpen=false;document.getElementById('f3SharePanel').classList.remove('open');}});
 })();

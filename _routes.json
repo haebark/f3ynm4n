@@ -1,5 +1,20 @@
 {
   "version": 1,
-  "include": ["/*"],
-  "exclude": ["/assets/*", "/favicon.svg", "/og_default.png", "/robots.txt", "/sitemap.xml", "/admin.html", "/admin", "/login.html", "/login"]
+  "include": [
+    "/*"
+  ],
+  "exclude": [
+    "/assets/*",
+    "/favicon.svg",
+    "/og_default.png",
+    "/robots.txt",
+    "/sitemap.xml",
+    "/admin.html",
+    "/admin",
+    "/login.html",
+    "/login",
+    "/og_default.jpg",
+    "/favicon.ico",
+    "/apple-touch-icon.png"
+  ]
 }

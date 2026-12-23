@@ -11,11 +11,11 @@
 <meta property="og:title" content="시티팝이라는 괴물 · F3YNM4N">
 <meta property="og:description" content="정체 없는 장르의 사칭에 대하여.">
 <meta property="og:url" content="https://f3ynm4n.com/citypop">
-<meta property="og:image" content="https://f3ynm4n.com/og_default.png">
+<meta property="og:image" content="https://f3ynm4n.com/og_default.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="시티팝이라는 괴물 · F3YNM4N">
 <meta name="twitter:description" content="정체 없는 장르의 사칭에 대하여.">
-<meta name="twitter:image" content="https://f3ynm4n.com/og_default.png">
+<meta name="twitter:image" content="https://f3ynm4n.com/og_default.jpg">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T3YHJJJFTF"></script>
@@ -317,6 +317,7 @@ footer{
 .f3-share-toast.show{opacity:1;transform:translateY(0);}
 @media(max-width:640px){.f3-share-btn{bottom:24px;right:20px;}.f3-share-toast{right:20px;bottom:90px;}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://f3ynm4n.com/citypop#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://f3ynm4n.com/citypop"},"headline":"시티팝이라는 괴물","url":"https://f3ynm4n.com/citypop","inLanguage":"ko","author":{"@type":"Person","name":"F3YNM4N","url":"https://f3ynm4n.com/about"},"publisher":{"@type":"Organization","name":"F3YNM4N","url":"https://f3ynm4n.com/"},"isPartOf":{"@id":"https://f3ynm4n.com/#website"},"datePublished":"2026-07-17T14:20:55.286278+00:00","description":"정체 없는 장르의 사칭에 대하여. 죽어버린 전통을 뒤집어 쓴 괴물이 내가 시티팝이요 하는 꼴이다."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"전체 글","item":"https://f3ynm4n.com/all-articles"},{"@type":"ListItem","position":2,"name":"시티팝이라는 괴물","item":"https://f3ynm4n.com/citypop"}]}]}</script>
 </head>
 <body>
 
@@ -515,7 +516,7 @@ document.querySelectorAll('.para,.para-open,.key-line,.confession,.closing,.sect
     if(!KAKAO_KEY){showToast('카카오 앱키 필요');return;}
     loadKakaoSDK(function(){
       var desc=document.querySelector('meta[name="description"]');
-      Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title,description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.png',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});
+      Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title,description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.jpg',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});
     });
   };
   function showToast(msg){var t=document.getElementById('f3Toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show');},2000);}

@@ -11,7 +11,7 @@
 <meta property="og:title" content="내리사랑의 역설 · F3YNM4N">
 <meta property="og:description" content="사랑은 정말 위에서 아래로 흐르는 것일까.">
 <meta property="og:url" content="https://f3ynm4n.com/naerisarang">
-<meta property="og:image" content="https://f3ynm4n.com/og_default.png">
+<meta property="og:image" content="https://f3ynm4n.com/og_default.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="https://f3ynm4n.com/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -169,6 +169,7 @@
     footer{padding:28px 24px;flex-direction:column;align-items:flex-start;}
   }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://f3ynm4n.com/naerisarang#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://f3ynm4n.com/naerisarang"},"headline":"내리사랑의 역설","url":"https://f3ynm4n.com/naerisarang","inLanguage":"ko","author":{"@type":"Person","name":"F3YNM4N","url":"https://f3ynm4n.com/about"},"publisher":{"@type":"Organization","name":"F3YNM4N","url":"https://f3ynm4n.com/"},"isPartOf":{"@id":"https://f3ynm4n.com/#website"},"datePublished":"2026-07-22T06:54:58.764852+00:00","description":"사랑은 정말 위에서 아래로 흐르는 것일까 — 두 아이를 키우며 다시 생각해 본 무조건성의 방향."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"전체 글","item":"https://f3ynm4n.com/all-articles"},{"@type":"ListItem","position":2,"name":"내리사랑의 역설","item":"https://f3ynm4n.com/naerisarang"}]}]}</script>
 </head>
 <body>
 
@@ -307,7 +308,7 @@
   window.f3ToggleShare=function(){panelOpen=!panelOpen;document.getElementById('f3SharePanel').classList.toggle('open',panelOpen);};
   window.f3CopyUrl=function(){var url=location.href;navigator.clipboard.writeText(url).then(function(){showToast('URL 복사됨');}).catch(function(){var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);showToast('URL 복사됨');});panelOpen=false;document.getElementById('f3SharePanel').classList.remove('open');};
   var xLink=document.getElementById('f3ShareX');if(xLink){xLink.href='https://twitter.com/intent/tweet?text='+encodeURIComponent(document.title)+'&url='+encodeURIComponent(location.href);}
-  window.f3ShareKakao=function(){if(!KAKAO_KEY){showToast('카카오 앱키 필요');return;}loadKakaoSDK(function(){var desc=document.querySelector('meta[name="description"]');Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title,description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.png',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});});};
+  window.f3ShareKakao=function(){if(!KAKAO_KEY){showToast('카카오 앱키 필요');return;}loadKakaoSDK(function(){var desc=document.querySelector('meta[name="description"]');Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title,description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.jpg',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});});};
   function showToast(msg){var t=document.getElementById('f3Toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show');},2000);}
   document.addEventListener('click',function(e){if(!document.getElementById('f3ShareBtn').contains(e.target)){panelOpen=false;document.getElementById('f3SharePanel').classList.remove('open');}});
 })();

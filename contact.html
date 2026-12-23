@@ -12,7 +12,7 @@
 <meta property="og:title" content="Contact · F3YNM4N">
 <meta property="og:description" content="F3YNM4N 문의 및 연락처">
 <meta property="og:url" content="https://f3ynm4n.com/contact">
-<meta property="og:image" content="https://f3ynm4n.com/og_default.png">
+<meta property="og:image" content="https://f3ynm4n.com/og_default.jpg">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 :root{
@@ -58,6 +58,7 @@ footer{border-top:1px solid var(--border2);padding:28px 48px;display:flex;align-
 @media(max-width:640px){header{padding:14px 20px;},.hero-inner{padding:0 20px 56px;}.body-wrap{padding:56px 20px 80px;}footer{padding:24px 20px;flex-direction:column;gap:8px;}}
 </style>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","url":"https://f3ynm4n.com/contact","name":"Contact","isPartOf":{"@id":"https://f3ynm4n.com/#website"},"inLanguage":"ko"}]}</script>
 </head>
 <body>
 <div class="cursor" id="cursor"></div>
@@ -211,7 +212,7 @@ document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cursor.style
     if(!KAKAO_KEY){showToast('카카오 앱키 필요');return;}
     loadKakaoSDK(function(){
       var desc=document.querySelector('meta[name="description"]');
-      Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title||'F3YNM4N',description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.png',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});
+      Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title||'F3YNM4N',description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.jpg',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});
     });
   };
   function showToast(msg){var t=document.getElementById('f3Toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show');},2000);}

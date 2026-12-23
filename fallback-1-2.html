@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《우리동네 슈퍼스타 폴백》 1-2 · F3YNM4N</title>
+<link rel="canonical" href="https://f3ynm4n.com/fallback-1-2">
+<meta name="description" content="EP04 – 고장과 구조 비가 내리기 직전, 도시는 무척 조용해진다. 지하 도로에서 구조 신호가 떴을 때, 제이는 이미 장비를 메고 달리고 있었다. 손목 장치의 진동은 무시할 수 없을 만큼 선명했고, 그가 만든 시스템은 자주 고장났지만, ‘사람 찾는 건 잘 잡는다’는 평가만큼은 변하지 ">
+<meta property="og:title" content="《우리동네 슈퍼스타 폴백》 1-2">
+<meta property="og:description" content="EP04 – 고장과 구조 비가 내리기 직전, 도시는 무척 조용해진다. 지하 도로에서 구조 신호가 떴을 때, 제이는 이미 장비를 메고 달리고 있었다. 손목 장치의 진동은 무시할 수 없을 만큼 선명했고, 그가 만든 시스템은 자주 고장났지만, ‘사람 찾는 건 잘 잡는다’는 평가만큼은 변하지 ">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://f3ynm4n.com/og_default.jpg">
+<meta property="og:url" content="https://f3ynm4n.com/fallback-1-2">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700;900&family=Noto+Sans+KR:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --black: #0d0d0b;
+  --off-white: #f2ede6;
+  --gold: #c8963e;
+  --gold-dim: #8a6428;
+  --mid: #6a6560;
+  --border: rgba(200,150,62,0.18);
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--black);
+  color: var(--off-white);
+  font-family: 'Noto Sans KR', sans-serif;
+  min-height: 100vh;
+  cursor: auto;
+}
+body::before {
+  content:'';position:fixed;inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events:none;z-index:100;opacity:.4;
+}
+.cursor { position:fixed;width:6px;height:6px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%); }
+.cursor-ring { position:fixed;width:32px;height:32px;border:1px solid rgba(200,150,62,.4);border-radius:50%;pointer-events:none;z-index:9998;transition:all .25s;transform:translate(-50%,-50%); }
+
+/* 읽기 진행 바 */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: var(--gold);
+  z-index: 9999;
+  transition: width .1s linear;
+}
+
+/* HEADER */
+header {
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  padding:16px 48px;
+  display:flex;align-items:center;justify-content:space-between;
+  border-bottom:1px solid var(--border);
+  background:rgba(13,13,11,.9);
+  backdrop-filter:blur(12px);
+}
+.logo { font-family:'Space Mono',monospace;font-size:14px;font-weight:700;color:var(--gold);letter-spacing:2px;text-decoration:none; }
+.logo span { color:var(--off-white);opacity:.4; }
+.header-home { font-size:11px;letter-spacing:2px;color:var(--mid);text-decoration:none;text-transform:uppercase;transition:color .2s; }
+.header-home:hover { color:var(--gold); }
+
+/* LOADING */
+#loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 16px;
+}
+.loading-logo {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 6px;
+  color: var(--gold);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+@keyframes pulse { 0%,100%{opacity:.3} 50%{opacity:1} }
+
+/* HERO */
+.article-hero {
+  min-height: 55vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 120px 48px 60px;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+}
+.article-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 30% 50%, rgba(200,150,62,.06) 0%, transparent 60%),
+    linear-gradient(180deg, rgba(13,13,11,0) 0%, rgba(13,13,11,.95) 100%);
+}
+.article-hero-inner { position: relative; z-index: 2; max-width: 720px; }
+.article-tag {
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0;
+  animation: fadeUp .7s ease forwards .2s;
+}
+.article-tag::before { content:''; display:inline-block; width:20px; height:1px; background:var(--gold); }
+.article-title {
+  font-family: 'Noto Serif KR', serif;
+  font-size: clamp(32px, 5vw, 64px);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  color: var(--off-white);
+  margin-bottom: 20px;
+  opacity: 0;
+  animation: fadeUp .7s ease forwards .4s;
+}
+.article-subtitle {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.8;
+  color: rgba(242,237,230,.6);
+  max-width: 560px;
+  margin-bottom: 28px;
+  opacity: 0;
+  animation: fadeUp .7s ease forwards .6s;
+}
+.article-meta {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  opacity: 0;
+  animation: fadeUp .7s ease forwards .8s;
+}
+.meta-item {
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--mid);
+}
+.meta-item strong { color: var(--gold-dim); display: block; margin-bottom: 3px; font-size: 8px; text-transform: uppercase; }
+.meta-sep { width: 1px; height: 24px; background: var(--border); }
+@keyframes fadeUp { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
+
+/* ARTICLE BODY */
+.article-body {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 64px 48px;
+}
+.article-content {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 2.1;
+  color: rgba(242,237,230,.82);
+}
+.article-content p { margin-bottom: 22px; }
+.article-content h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--off-white);
+  margin: 40px 0 16px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.article-content h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--off-white);
+  margin: 28px 0 12px;
+}
+.article-content strong { color: var(--off-white); font-weight: 600; }
+.article-content em { color: var(--gold); font-style: normal; }
+.article-content blockquote {
+  border-left: 3px solid var(--gold);
+  padding: 16px 20px;
+  margin: 28px 0;
+  background: rgba(200,150,62,.04);
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.85;
+  color: rgba(242,237,230,.85);
+}
+.article-content hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 40px 0;
+}
+.article-content a { color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(200,150,62,.3); }
+.article-content a:hover { border-color: var(--gold); }
+
+/* 창작 전용 스타일 */
+.fiction .article-content {
+  font-size: 15.5px;
+  line-height: 2.3;
+}
+.fiction .article-content p { margin-bottom: 18px; }
+
+/* SERIES NAV */
+.series-nav {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 20px 0;
+  margin-bottom: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.series-nav-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.series-ep {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  text-decoration: none;
+  color: var(--mid);
+  font-size: 13px;
+  transition: color .2s;
+  border-left: 2px solid transparent;
+  padding-left: 10px;
+}
+.series-ep:hover, .series-ep.current { color: var(--off-white); border-left-color: var(--gold); }
+.series-ep.current { color: var(--gold); }
+.series-ep-num {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  color: var(--gold-dim);
+  flex-shrink: 0;
+}
+
+/* PREV / NEXT NAV */
+.article-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  border-top: 1px solid var(--border);
+  margin-top: 0;
+}
+.article-nav-item {
+  display: block;
+  padding: 28px;
+  border: 1px solid var(--border);
+  text-decoration: none;
+  color: inherit;
+  transition: background .2s;
+}
+.article-nav-item:hover { background: rgba(200,150,62,.04); }
+.article-nav-item.next { text-align: right; }
+.article-nav-dir {
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.article-nav-title {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--off-white);
+}
+@media (max-width: 768px) {
+  .article-nav { grid-template-columns: 1fr; }
+}
+
+/* PREV / NEXT NAV */
+.related-section {
+  padding: 48px;
+  border-top: 1px solid var(--border);
+}
+.related-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.related-label::after { content:''; flex:1; height:1px; background:var(--border); display:block; }
+.related-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px; }
+.related-card {
+  display: block;
+  padding: 28px;
+  border: 1px solid var(--border);
+  text-decoration: none;
+  color: inherit;
+  transition: background .2s;
+}
+.related-card:hover { background: rgba(200,150,62,.04); }
+.related-card-tag { font-family:'Space Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin-bottom:10px; }
+.related-card-title { font-family:'Noto Serif KR',serif;font-size:15px;font-weight:700;line-height:1.5;color:var(--off-white);margin-bottom:16px; }
+.related-card-arrow { font-family:'Space Mono',monospace;font-size:10px;color:var(--gold);letter-spacing:1px; }
+
+/* FOOTER */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 24px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(13,13,11,.8);
+}
+footer .pub { font-family:'Space Mono',monospace;font-size:10px;letter-spacing:2px;color:var(--gold); }
+footer .nav-links { display:flex;gap:24px; }
+footer .nav-links a { font-size:11px;color:var(--mid);text-decoration:none;letter-spacing:1px; }
+footer .nav-links a:hover { color:var(--gold); }
+
+/* NOT FOUND */
+.not-found {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  display: none;
+}
+.not-found-num { font-family:'Space Mono',monospace;font-size:80px;font-weight:700;color:rgba(200,150,62,.15);line-height:1; }
+.not-found-msg { font-family:'Noto Serif KR',serif;font-size:16px;color:var(--mid); }
+
+@media (max-width: 768px) {
+  header { padding: 14px 20px; }
+  .article-hero { padding: 100px 20px 48px; }
+  .article-body { padding: 40px 20px; }
+  .related-section { padding: 32px 20px; }
+  .related-grid { grid-template-columns: 1fr; }
+  footer { padding: 20px; flex-direction: column; gap: 8px; text-align: center; }
+  .article-meta { flex-wrap: wrap; gap: 12px; }
+}
+</style>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T3YHJJJFTF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T3YHJJJFTF');
+</script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://f3ynm4n.com/fallback-1-2#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://f3ynm4n.com/fallback-1-2"},"headline":"《우리동네 슈퍼스타 폴백》 1-2","url":"https://f3ynm4n.com/fallback-1-2","inLanguage":"ko","author":{"@type":"Person","name":"F3YNM4N","url":"https://f3ynm4n.com/about"},"publisher":{"@type":"Organization","name":"F3YNM4N","url":"https://f3ynm4n.com/"},"isPartOf":{"@id":"https://f3ynm4n.com/#website"},"datePublished":"2026-05-04T07:12:48.325772+00:00","description":"EP04 – 고장과 구조 비가 내리기 직전, 도시는 무척 조용해진다. 지하 도로에서 구조 신호가 떴을 때, 제이는 이미 장비를 메고 달리고 있었다. 손목 장치의 진동은 무시할 수 없을 만큼 선명했고, 그가 만든 시스템은 자주 고장났지만, ‘사람 찾는 건 잘 잡는다’는 평가만큼은 변하지 "},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"전체 글","item":"https://f3ynm4n.com/all-articles"},{"@type":"ListItem","position":2,"name":"《우리동네 슈퍼스타 폴백》 1-2","item":"https://f3ynm4n.com/fallback-1-2"}]}]}</script>
+</head>
+<body>
+
+<div class="reading-progress" id="readingProgress"></div>
+
+<div class="cursor" id="cursor" style="display:none"></div>
+<div class="cursor-ring" id="cursorRing" style="display:none"></div>
+
+<header>
+  <a href="/" class="logo">F3YNM4N<span>.mag</span></a>
+  <a href="/" class="header-home">← 홈으로</a>
+</header>
+
+<!-- 로딩 -->
+<div id="loading" style="display:none;">
+  <div class="loading-logo">F3YNM4N</div>
+</div>
+
+<!-- 글 없음 -->
+<div class="not-found" id="not-found">
+  <div class="not-found-num">404</div>
+  <div class="not-found-msg">글을 찾을 수 없습니다.</div>
+  <a href="/" style="font-family:'Space Mono',monospace;font-size:11px;color:var(--gold);letter-spacing:2px;text-decoration:none;margin-top:8px;">← 홈으로</a>
+</div>
+
+<!-- 글 본문 -->
+<div id="article-wrap">
+  <div class="article-hero" id="article-hero">
+    <div class="article-hero-inner">
+      <div class="article-tag" id="article-tag">창작</div>
+      <h1 class="article-title" id="article-title">《우리동네 슈퍼스타 폴백》 1-2</h1>
+      <p class="article-subtitle" id="article-subtitle"></p>
+      <div class="article-meta" id="article-meta"><div class="meta-item"><strong>카테고리</strong>창작</div><div class="meta-sep"></div><div class="meta-item"><strong>작성일</strong><time datetime="2026-05-04">2026-05-04</time></div></div>
+    </div>
+  </div>
+
+  <div class="article-body fiction" id="article-body"><nav aria-label="시리즈"><a href="/all-articles">전체 글</a> · <a href="/fallback-1-1">1-1화</a> · <a href="/fallback-1-2">1-2화</a> · <a href="/fallback-1-3">1-3화</a> · <a href="/fallback-1-4">1-4화</a></nav>
+    <!-- 시리즈 네비 -->
+    <div id="series-nav-wrap"></div>
+    <!-- 본문 -->
+    <div class="article-content" id="article-content"><p>EP04 – 고장과 구조<br> <br>비가 내리기 직전,<br>도시는 무척 조용해진다.<br>지하 도로에서 구조 신호가 떴을 때,<br>제이는 이미 장비를 메고 달리고 있었다.<br>손목 장치의 진동은 무시할 수 없을 만큼 선명했고,<br>그가 만든 시스템은 자주 고장났지만,<br>‘사람 찾는 건 잘 잡는다’는 평가만큼은 변하지 않았다.<br> <br>오늘은 3호선 배기구 근처.<br>노숙자 몇 명이 갇힌 채 가스 누출이 발생했다는 정보였다.<br>그는 장비를 펼쳐 들고, 통풍구를 들어 올렸다.<br>SCRAP 033<br>“우산 씌워준 아이 / 2024.03.02”<br>잠시 그 번호를 확인하고, 조심스럽게 장비를 연결했다.<br>그러나 그 순간, 삐— 하는 경고음이 울렸고<br>작동 회로가 부풀어 오르더니 그대로 터졌다.<br>연기와 열.<br>그리고 차가운 경고음.<br>“제발… 지금은… 안 돼…”<br>그는 장비를 부여잡고, 다급히 매뉴얼 조작을 시도했지만<br>이미 배기구 쪽은 연기로 가득 찼다.</p>
+<p>그때였다.<br>쉭.<br>화살 하나가 날아들어, 한쪽 펜널을 정통으로 쐈다.<br>바람이 다시 돌고, 연기가 분산되었다.<br>그 뒤,<br>어둠 속에서 검은 재킷을 입은 인물이 걸어 나왔다.<br>고스트 애로우.<br>그녀는 말 없이 장비를 거두고,<br>잔해 너머로 몸을 기울이며 구조자들을 끌어올렸다.<br>제이는 멀뚱히 서서, 그녀가 사람을 구조하는 모습을 바라보다가<br>결국 참지 못하고 말했다.<br>“…지금… 나한텐 아무 말 없이?”<br>에이버리는 고개도 돌리지 않고 말했다.<br>“당신이 늦었으니까.”<br>“그런 식이면… 사람 못 구해요.”<br>“그런 식이라서, 사람을 구한 거지.”<br> <br>침묵.<br>한 노숙자가 기침을 하며 벽에 기대 섰다.<br>제이는 그를 부축하려 하다가, 한 발 늦었다.<br>에이버리가 먼저 손을 내밀었고,<br>그 노인은 그대로 그녀의 팔을 잡았다.<br>그 장면이,<br>묘하게 제이의 속을 쿡 찔렀다.<br> <br>그날 밤,<br>그는 케슬러의 실험실에서 장비 파츠를 다시 해체하고 있었다.<br>하루가 지나기도 전에 손에 들린 SCRAP 파츠에<br>글자가 새겨졌다.<br>SCRAP 034<br>“실패한 구조 / 2024.03.04”<br>케슬러는 옆에서 낡은 책을 읽다가, 고개를 들지 않은 채 중얼거렸다.<br>“이젠 실패도 기록하냐?”<br>제이는 대답하지 않았다.<br>그저 펜으로 조용히 줄을 긋고, 스티커를 한 장 붙였다.<br>“안 남기면…<br>또 같은 실수 하잖아요.”<br> <br>다음 날,<br>거리 전광판에는 루시엔 마르의 연설 일부가 흐르고 있었다.<br>“무허가 영웅 활동이 가져오는 불안,<br>시민 여러분, 믿지 않아도 됩니다.<br>우리에겐 시스템이 있습니다.”<br>제이는 그 아래에서 서서<br>전광판을 올려다보며<br>조용히 중얼거렸다.<br>“당신들은 시스템 믿고,<br>나는… 연기나는 장비나 믿지 뭐.”</p>
+<p>EP05 – 섞이지 않는 둘<br> <br>도시 외곽, 폐철도 지하.<br>한때 피난소로 쓰였던 이곳에 오늘은 새로운 구조 요청이 들어왔다.<br>실종자 두 명.<br>배기구, 도심 연결 터널, 그리고 감시망 미탐지 구역.<br>그런 장소를 굳이 찾는 사람은 드물었다.<br>그리고,<br>그런 장소에 굳이 오는 사람은… 둘밖에 없</p>
+<p>제이는 환기구 아래에서 로프를 던지고 있었다.<br>장비는 완전히 수동식으로 바꿨다.<br>연기는 없고, 대신 팔에 멍이 들었다.<br>“이번엔 폭발 안 할 거야. 아마도.”<br>그가 작게 혼잣말을 중얼거릴 때,<br>뒤에서 그림자가 움직였다.<br>“신뢰도가 낮은 걸 들고 구조하러 오는 이유는 뭘까.”<br>그 목소리에 제이는 반사적으로 고개를 돌렸다.<br>“당신이 왜 여기에…”<br>에이버리는 복면을 쓰고 있었다.<br>그러나 조준도, 무장도 하지 않은 채였다.<br>그녀는 벽에 등을 기댄 채 조용히 말했다.<br>“이번 건은 둘이 아니면 안 된대.”<br>“누가 그래?”<br>“그들이. 구조요청에 답한 건 두 명 뿐이니까.”<br> <br>그들은 말없이 움직였다.<br>제이는 먼저 통로를 열고, 에이버리는 뒤에서 조준했다.<br>서로 이름도, 역할도 정하지 않았지만<br>위험한 순간마다 동작이 교차했다.<br>하지만, 그것만으로는 충분하지 않았다.<br> <br>터널 안.<br>실종자 중 한 명이 구조 직후 패닉 상태에 빠졌다.<br>제이가 손을 뻗었지만, 그녀는 소리를 지르며 뒷걸음질쳤다.<br>“뭐야, 그 복장… 그거 무슨 무기야?”<br>“무기 아니에요. 구조장비예요.”<br>에이버리가 다가와 짧게 말했다.<br>“당신이 자극했어.”<br>“난 말도 안 했는데!”<br>“그러니까.<br>그 얼굴, 그 표정,<br>전부 불안하게 만들었어.”<br> <br>제이는 잠시 멈췄다가, 조용히 말했다.<br>“나는… 사람한테 말 걸어야 구조할 수 있어요.”<br>“난, 말 안 해도 구조해요.”<br>그 말에 제이는 고개를 돌렸다.<br>“그러니까 문제라고요.”<br> <br>탈출 직후,<br>그들은 잠시 숨을 고르며 지하철 승강장 뒤편에서 마주 앉았다.<br>말은 없었고,<br>소리도 없었다.<br>에이버리가 먼저 고개를 들었다.<br>“넌 왜 계속 이 짓을 해?”<br>제이는 가방에서 부품 하나를 꺼내 조용히 닦으며 대답했다.<br>“한 번이라도 안 하면,<br>그날은 그냥… 죄책감 때문에 못 자요.”<br>에이버리는 아무 말도 하지 않았다.<br>그저 멀리 있는 배전반을 바라봤다.<br> <br>제이는 조용히 부품에 번호를 새겼다.<br>SCRAP 035<br>“함께 구조 / 2024.03.05”<br>하지만 그 아래,<br>그는 혼잣말처럼 적어 넣었다.<br>“같이 있었지만,<br>같다고 할 수는 없는.”</p>
+<p>EP06 – 소문과 프레임<br> <br>“위험 요소 제거는 선택이 아니라, 의무입니다.”<br>칼리지 시티 전광판,<br>루시엔 마르의 연설이 송출되고 있었다.<br>그의 목소리는 부드러웠고, 말투는 안정적이었다.<br>그리고 무엇보다,<br>사람들이 듣고 싶어 하는 말만 골라서 했다.<br> <br>제이는 그 말이 자기 자신을 향하고 있다는 걸<br>아직 모른 채, 배달을 마치고 건물 뒷편에 장비를 조립하고 있었다.<br>SCRAP 036.<br>“지하실 탈출 지원 / 2024.03.06”<br>그는 그 번호를 정성스럽게 부품에 새기며 혼잣말했다.<br>“오늘은… 3분 빨랐고, 장비는… 겨우 세 번만 터졌네. 괜찮아.”<br>그 순간, 휴대 단말기에서 알림이 떴다.<br>「방금 구조된 대상, 현장 인터뷰 발언 등록됨.」<br>제이는 무심코 재생했다.<br>“솔직히… 그 사람이 도와줬는지는 잘 모르겠어요.<br>갑자기 나타나서 뭐라 하더니, 장비가 터지고… 좀 무서웠어요.<br>히어로… 맞나요?”</p>
+<p>그는 말이 없었다.<br>장비 조립을 멈춘 채, 한동안 화면만 바라보았다.<br>그의 표정은 특별히 흔들리지 않았지만,<br>손끝이 멈춘 시간은 그 누구보다 길었다.<br> <br>도시의 인터넷 커뮤니티에는<br>그 날 구조 장면의 ‘편집된 드론 영상’이 퍼지고 있었다.<br>“의도 불명 구조자”,<br>“무면허 장비 사용”,<br>“접근 금지 구역 침입”<br>에이버리는 모니터 앞에서<br>그 영상 속 제이의 실루엣을 바라보다가<br>작게 중얼거렸다.<br>“벌써… 시작됐네.”<br> <br>제이는 그날 밤 케슬러의 실험실 문 앞에서 앉아 있었다.<br>문은 잠겨 있었고, 안에서 불빛은 꺼져 있었다.<br>그는 문 앞에 장비 케이스 하나를 내려놓았다.<br>메모만 짧게 적혀 있었다.<br>“지금은 당신 말이 맞을지도 몰라요.”<br> <br>도시 게시판, 뉴스, 팟캐스트, 거리방송.<br>모든 채널이 한 방향을 가리키고 있었다.<br>“도시의 안정을 위협하는 무허가 행위에 대한 규제안이 발의되었습니다.<br>공식 히어로 외 활동자는 ‘시민 불안 조장’으로 간주됩니다.”<br> <br>밤,<br>제이는 지하도로 내려가는 계단에 앉아 있었다.<br>사람들의 말,<br>시민들의 표정,<br>모두 다 알고 있었다.<br>하지만,<br>그럼에도 불구하고.<br>그는 옷을 털고 일어났다.<br>가방을 다시 메고, SCRAP 파츠를 가방에 정리하며 중얼거렸다.<br>“…사람들이 기억 안 해도 돼.<br>그날,<br>그 사람이 날 봤다는 것만으로 충분해.”</p></div>
+  </div>
+
+  <!-- 이전/다음 글 -->
+  <div id="article-nav" style="display:none;"></div>
+
+  <!-- 연관 글 -->
+  <div class="related-section" id="related-wrap" style="display:none;">
+    <div class="related-label">다음으로 읽기</div>
+    <div class="related-grid" id="related-grid"></div>
+  </div>
+</div>
+
+<footer>
+  <span class="pub">F3YNM4N · 2026</span>
+  <div class="nav-links">
+    <a href="/">← 홈</a>
+    <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ 위로</a>
+  </div>
+</footer>
+
+<script>
+// 커스텀 커서 (터치 디바이스 비활성화)
+const isTouchDevice = ('ontouchstart' in window) || navigator.maxTouchPoints > 0;
+const cursor = document.getElementById('cursor');
+const ring = document.getElementById('cursorRing');
+if (isTouchDevice) {
+  cursor.style.display = 'none';
+  ring.style.display = 'none';
+  document.body.style.cursor = 'auto';
+} else {
+  cursor.style.display = ""; ring.style.display = ""; document.body.style.cursor = "none";
+  let mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cursor.style.left = mx+'px'; cursor.style.top = my+'px'; });
+  (function loop() { rx += (mx-rx)*.12; ry += (my-ry)*.12; ring.style.left=rx+'px'; ring.style.top=ry+'px'; requestAnimationFrame(loop); })();
+}
+
+// 읽기 진행 바
+window.addEventListener('scroll', () => {
+  const doc = document.documentElement;
+  const scrolled = doc.scrollTop || document.body.scrollTop;
+  const total = doc.scrollHeight - doc.clientHeight;
+  const pct = total > 0 ? (scrolled / total) * 100 : 0;
+  document.getElementById('readingProgress').style.width = pct + '%';
+});
+
+// bfcache 복원 시 재실행 방지
+window.addEventListener('pageshow', (e) => {
+  if (e.persisted) return; // bfcache에서 즉시 복원 — 재실행 불필요
+  // Static article, no API required to read the body.
+});</script>
+
+<!-- =============================================
+  F3YNM4N 공유 버튼 컴포넌트
+============================================= -->
+<style>
+.f3-share-btn{
+  position:fixed;bottom:36px;right:36px;z-index:1000;
+  display:flex;flex-direction:column;align-items:flex-end;gap:10px;
+}
+.f3-share-toggle{
+  width:44px;height:44px;border-radius:50%;
+  background:#c8963e;border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  transition:transform .2s,background .2s;
+  box-shadow:0 2px 12px rgba(200,150,62,.35);
+}
+.f3-share-toggle:hover{background:#d4a44a;transform:scale(1.08);}
+.f3-share-toggle svg{width:18px;height:18px;fill:none;stroke:#0d0d0b;stroke-width:2;stroke-linecap:round;}
+.f3-share-panel{
+  display:flex;flex-direction:column;gap:6px;
+  opacity:0;transform:translateY(8px) scale(.96);
+  pointer-events:none;
+  transition:opacity .18s ease,transform .18s ease;
+}
+.f3-share-panel.open{opacity:1;transform:translateY(0) scale(1);pointer-events:all;}
+.f3-share-item{
+  display:flex;align-items:center;gap:10px;
+  background:#0d0d0b;border:1px solid rgba(200,150,62,.3);
+  padding:10px 16px;cursor:pointer;
+  font-family:'Space Mono',monospace;font-size:10px;letter-spacing:1.5px;
+  color:#c8963e;text-transform:uppercase;white-space:nowrap;
+  transition:background .15s,border-color .15s;text-decoration:none;
+}
+.f3-share-item:hover{background:#1a1814;border-color:rgba(200,150,62,.6);}
+.f3-share-item .f3-share-icon{width:16px;height:16px;flex-shrink:0;display:flex;align-items:center;justify-content:center;}
+.f3-share-toast{
+  position:fixed;bottom:100px;right:36px;z-index:1001;
+  background:#0d0d0b;border:1px solid rgba(200,150,62,.4);
+  padding:10px 18px;
+  font-family:'Space Mono',monospace;font-size:10px;letter-spacing:1.5px;color:#c8963e;
+  opacity:0;transform:translateY(4px);
+  transition:opacity .2s,transform .2s;pointer-events:none;
+}
+.f3-share-toast.show{opacity:1;transform:translateY(0);}
+@media(max-width:640px){
+  .f3-share-btn{bottom:24px;right:20px;}
+  .f3-share-toast{right:20px;bottom:90px;}
+}
+</style>
+
+<div class="f3-share-btn" id="f3ShareBtn">
+  <div class="f3-share-panel" id="f3SharePanel">
+    <button class="f3-share-item" onclick="f3CopyUrl()">
+      <span class="f3-share-icon">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c8963e" stroke-width="2" stroke-linecap="round">
+          <rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+        </svg>
+      </span>
+      URL 복사
+    </button>
+    <a class="f3-share-item" id="f3ShareX" href="#" target="_blank" rel="noopener">
+      <span class="f3-share-icon">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="#c8963e">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+      </span>
+      X 공유
+    </a>
+    <button class="f3-share-item" onclick="f3ShareKakao()">
+      <span class="f3-share-icon">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="#c8963e">
+          <path d="M12 3C6.477 3 2 6.477 2 10.5c0 2.667 1.583 5.013 4 6.416V21l3.5-2.5c.823.166 1.666.25 2.5.25 5.523 0 10-3.477 10-7.5S17.523 3 12 3z"/>
+        </svg>
+      </span>
+      카카오톡
+    </button>
+  </div>
+  <button class="f3-share-toggle" id="f3ShareToggle" onclick="f3ToggleShare()" aria-label="공유">
+    <svg viewBox="0 0 24 24">
+      <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+      <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+      <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+    </svg>
+  </button>
+</div>
+
+<div class="f3-share-toast" id="f3Toast">URL 복사됨</div>
+
+<script>
+(function(){
+  var KAKAO_KEY='e0642d0a5c0ae01b8893422a148e9aba';
+  function loadKakaoSDK(cb){
+    if(window.Kakao){cb();return;}
+    var s=document.createElement('script');
+    s.src='https://developers.kakao.com/sdk/js/kakao.min.js';
+    s.onload=function(){if(KAKAO_KEY&&!Kakao.isInitialized())Kakao.init(KAKAO_KEY);cb();};
+    document.head.appendChild(s);
+  }
+  var panelOpen=false;
+  window.f3ToggleShare=function(){
+    panelOpen=!panelOpen;
+    document.getElementById('f3SharePanel').classList.toggle('open',panelOpen);
+  };
+  window.f3CopyUrl=function(){
+    var url=location.href;
+    navigator.clipboard.writeText(url).then(function(){showToast('URL 복사됨');}).catch(function(){
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);showToast('URL 복사됨');
+    });
+    panelOpen=false;document.getElementById('f3SharePanel').classList.remove('open');
+  };
+  var xLink=document.getElementById('f3ShareX');
+  if(xLink){xLink.href='https://twitter.com/intent/tweet?text='+encodeURIComponent(document.title||'F3YNM4N')+'&url='+encodeURIComponent(location.href);}
+  window.f3ShareKakao=function(){
+    if(!KAKAO_KEY){showToast('카카오 앱키 필요');return;}
+    loadKakaoSDK(function(){
+      var desc=document.querySelector('meta[name="description"]');
+      Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title||'F3YNM4N',description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.jpg',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});
+    });
+  };
+  function showToast(msg){var t=document.getElementById('f3Toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show');},2000);}
+  document.addEventListener('click',function(e){
+    if(!document.getElementById('f3ShareBtn').contains(e.target)){panelOpen=false;document.getElementById('f3SharePanel').classList.remove('open');}
+  });
+})();
+</script>
+
+
+<!-- F3-ENGAGEMENT-V1 -->
+<script defer src="/assets/f3-engagement.js" data-f3-article="우리동네-슈퍼스타-폴백-12"></script>
+</body>
+</html>

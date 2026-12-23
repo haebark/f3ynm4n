@@ -14,11 +14,11 @@
 <meta property="og:title" content="비몽사몽의 착시 · F3YNM4N">
 <meta property="og:description" content="수면은 선택이 아니라 약이다.">
 <meta property="og:url" content="https://f3ynm4n.com/sleep">
-<meta property="og:image" content="https://f3ynm4n.com/og_default.png">
+<meta property="og:image" content="https://f3ynm4n.com/og_default.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="비몽사몽의 착시 · F3YNM4N">
 <meta name="twitter:description" content="수면은 선택이 아니라 약이다.">
-<meta name="twitter:image" content="https://f3ynm4n.com/og_default.png">
+<meta name="twitter:image" content="https://f3ynm4n.com/og_default.jpg">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 :root{
@@ -114,6 +114,7 @@ footer{border-top:1px solid rgba(109,40,217,.15);padding:28px 48px;display:flex;
 }
 </style>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://f3ynm4n.com/sleep#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://f3ynm4n.com/sleep"},"headline":"비몽사몽의 착시","url":"https://f3ynm4n.com/sleep","inLanguage":"ko","author":{"@type":"Person","name":"F3YNM4N","url":"https://f3ynm4n.com/about"},"publisher":{"@type":"Organization","name":"F3YNM4N","url":"https://f3ynm4n.com/"},"isPartOf":{"@id":"https://f3ynm4n.com/#website"},"datePublished":"2026-05-01T15:40:01.731788+00:00","description":"수면은 선택이 아니라 약이다."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"전체 글","item":"https://f3ynm4n.com/all-articles"},{"@type":"ListItem","position":2,"name":"비몽사몽의 착시","item":"https://f3ynm4n.com/sleep"}]}]}</script>
 </head>
 <body>
 
@@ -348,7 +349,7 @@ document.querySelectorAll('.type-section,.closing').forEach(el=>{
     if(!KAKAO_KEY){showToast('카카오 앱키 필요');return;}
     loadKakaoSDK(function(){
       var desc=document.querySelector('meta[name="description"]');
-      Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title||'F3YNM4N',description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.png',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});
+      Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title||'F3YNM4N',description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.jpg',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});
     });
   };
   function showToast(msg){var t=document.getElementById('f3Toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show');},2000);}

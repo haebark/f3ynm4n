@@ -14,11 +14,11 @@
 <meta property="og:title" content="토크나이저는 전략을 숨기지 않는다 · F3YNM4N">
 <meta property="og:description" content="어느 회사가 누구를 진짜 고객으로 생각하는지 알고 싶다면, IR 자료를 볼 필요가 없다. 토크나이저 도표 하나면 충분하다.">
 <meta property="og:url" content="https://f3ynm4n.com/tokenizer">
-<meta property="og:image" content="https://f3ynm4n.com/og_default.png">
+<meta property="og:image" content="https://f3ynm4n.com/og_default.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="토크나이저는 전략을 숨기지 않는다 · F3YNM4N">
 <meta name="twitter:description" content="어느 회사가 누구를 진짜 고객으로 생각하는지 알고 싶다면, IR 자료를 볼 필요가 없다. 토크나이저 도표 하나면 충분하다.">
-<meta name="twitter:image" content="https://f3ynm4n.com/og_default.png">
+<meta name="twitter:image" content="https://f3ynm4n.com/og_default.jpg">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 :root{
@@ -149,6 +149,7 @@ footer{border-top:1px solid rgba(200,150,62,.2);padding:28px 48px;display:flex;a
 .reading-progress{position:fixed;top:0;left:0;width:0%;height:2px;background:#c8963e;z-index:9999;transition:width .1s linear;}
 </style>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://f3ynm4n.com/tokenizer#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://f3ynm4n.com/tokenizer"},"headline":"토크나이저는 전략을 숨기지 않는다","url":"https://f3ynm4n.com/tokenizer","inLanguage":"ko","author":{"@type":"Person","name":"F3YNM4N","url":"https://f3ynm4n.com/about"},"publisher":{"@type":"Organization","name":"F3YNM4N","url":"https://f3ynm4n.com/"},"isPartOf":{"@id":"https://f3ynm4n.com/#website"},"datePublished":"2026-05-01T14:11:17.284485+00:00","description":"어느 회사가 누구를 진짜 고객으로 생각하는지 알고 싶다면, IR 자료를 볼 필요가 없다. 토크나이저 도표 하나면 충분하다."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"전체 글","item":"https://f3ynm4n.com/all-articles"},{"@type":"ListItem","position":2,"name":"토크나이저는 전략을 숨기지 않는다","item":"https://f3ynm4n.com/tokenizer"}]}]}</script>
 </head>
 <body>
 <div class="reading-progress" id="readingProgress"></div>
@@ -455,7 +456,7 @@ window.addEventListener('scroll',function(){
     if(!KAKAO_KEY){showToast('카카오 앱키 필요');return;}
     loadKakaoSDK(function(){
       var desc=document.querySelector('meta[name="description"]');
-      Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title||'F3YNM4N',description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.png',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});
+      Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title||'F3YNM4N',description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.jpg',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});
     });
   };
   function showToast(msg){var t=document.getElementById('f3Toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show');},2000);}

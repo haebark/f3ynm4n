@@ -6,7 +6,7 @@
   const meta = (property) => document.querySelector('meta[property="' + property + '"]')?.content;
   const title = meta('og:title') || document.title;
   const description = meta('og:description') || 'F3YNM4N MAGAZINE';
-  const imageUrl = meta('og:image') || 'https://f3ynm4n.com/og_default.png';
+  const imageUrl = meta('og:image') || 'https://f3ynm4n.com/og_default.jpg';
   const kakaoKey = 'e0642d0a5c0ae01b8893422a148e9aba';
   const kakaoSdk = 'https://t1.kakaocdn.net/kakao_js_sdk/2.8.4/kakao.min.js';
 

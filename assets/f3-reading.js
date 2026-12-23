@@ -20,6 +20,8 @@
   }
 
   function articleURL(row) {
+  const fallbackPath = ({"폴백-":"/fallback-1-1","우리동네-슈퍼스타-폴백-12":"/fallback-1-2","우리동네-슈퍼스타-폴백-13":"/fallback-1-3","우리동네-슈퍼스타-폴백-14":"/fallback-1-4"})[row.slug];
+  if (typeof fallbackPath === "string" && !row.href) return new URL(fallbackPath, location.origin);
     if (row.href) {
       try {
         const target = new URL(row.href, location.origin + '/');
@@ -94,7 +96,8 @@
     const list = document.getElementById('f3-all-articles');
     const status = document.getElementById('f3-archive-status');
     const rows = document.createDocumentFragment();
-    for (const row of articles) {
+    const archive = articles.some(row => row.slug === 'medici') ? articles : [...articles, {slug:'medici',title:'속력보다 방향',href:'/medici',created_at:'2026-11-17T00:00:00+09:00'}].sort((a,b)=>new Date(b.created_at)-new Date(a.created_at));
+    for (const row of archive) {
       const li = element('li');
       li.id = 'entry-' + row.slug;
       const a = element('a');
@@ -104,7 +107,7 @@
       rows.append(li);
     }
     list.replaceChildren(rows);
-    status.textContent = articles.length ? '공개 글 ' + articles.length + '편 · 최신순' : '공개된 글이 없습니다.';
+    status.textContent = archive.length ? '공개 글 ' + archive.length + '편 · 최신순' : '공개된 글이 없습니다.';
     let target = '';
     try { target = decodeURIComponent(location.hash.slice(1)); } catch { /* No entry to restore. */ }
     if (target.startsWith('entry-')) {

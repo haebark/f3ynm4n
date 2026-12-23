@@ -14,11 +14,11 @@
 <meta property="og:title" content="유통이라는 핑계 너머 · F3YNM4N">
 <meta property="og:description" content="유통 구조를 아무리 혁신해도 이 벽은 안 무너진다. 하드웨어가 다르다.">
 <meta property="og:url" content="https://f3ynm4n.com/food-security">
-<meta property="og:image" content="https://f3ynm4n.com/og_default.png">
+<meta property="og:image" content="https://f3ynm4n.com/og_default.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="유통이라는 핑계 너머 · F3YNM4N">
 <meta name="twitter:description" content="유통 구조를 아무리 혁신해도 이 벽은 안 무너진다. 하드웨어가 다르다.">
-<meta name="twitter:image" content="https://f3ynm4n.com/og_default.png">
+<meta name="twitter:image" content="https://f3ynm4n.com/og_default.jpg">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 :root{
@@ -149,6 +149,7 @@ footer{border-top:1px solid rgba(200,150,62,.2);padding:28px 48px;display:flex;a
 }
 </style>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://f3ynm4n.com/food-security#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://f3ynm4n.com/food-security"},"headline":"유통이라는 핑계 너머","url":"https://f3ynm4n.com/food-security","inLanguage":"ko","author":{"@type":"Person","name":"F3YNM4N","url":"https://f3ynm4n.com/about"},"publisher":{"@type":"Organization","name":"F3YNM4N","url":"https://f3ynm4n.com/"},"isPartOf":{"@id":"https://f3ynm4n.com/#website"},"datePublished":"2026-05-02T13:58:30.67394+00:00","description":"유통 구조를 아무리 혁신해도 이 벽은 안 무너진다. 하드웨어가 다르다."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"전체 글","item":"https://f3ynm4n.com/all-articles"},{"@type":"ListItem","position":2,"name":"유통이라는 핑계 너머","item":"https://f3ynm4n.com/food-security"}]}]}</script>
 </head>
 <body>
 
@@ -412,7 +413,7 @@ document.querySelectorAll('.section,.area-box,.stat-box,.fact-box,.prescription'
     if(!KAKAO_KEY){showToast('카카오 앱키 필요');return;}
     loadKakaoSDK(function(){
       var desc=document.querySelector('meta[name="description"]');
-      Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title||'F3YNM4N',description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.png',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});
+      Kakao.Share.sendDefault({objectType:'feed',content:{title:document.title||'F3YNM4N',description:desc?desc.content:'',imageUrl:'https://f3ynm4n.com/og_default.jpg',link:{mobileWebUrl:location.href,webUrl:location.href}},buttons:[{title:'읽기',link:{mobileWebUrl:location.href,webUrl:location.href}}]});
     });
   };
   function showToast(msg){var t=document.getElementById('f3Toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show');},2000);}
