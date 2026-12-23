@@ -4,7 +4,7 @@
     <loc>https://f3ynm4n.com/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/pbgc</loc>
@@ -604,7 +604,7 @@
   </url>
   <url>
     <loc>https://f3ynm4n.com/misik-extras</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/coffee-price-and-place</loc>
@@ -636,7 +636,7 @@
   </url>
   <url>
     <loc>https://f3ynm4n.com/all-articles</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://f3ynm4n.com/not-my-novel</loc>
@@ -817,5 +817,9 @@
   <url>
     <loc>https://f3ynm4n.com/fallback-1-4</loc>
     <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://f3ynm4n.com/fine-dining</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>
