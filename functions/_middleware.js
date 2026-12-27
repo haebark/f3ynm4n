@@ -1,6 +1,6 @@
 import {latestRows, latestCards, rss} from './_seo.js';
 const stylesheet = '<link rel="stylesheet" href="/assets/f3-reading.css?v=2">';
-const reader = '<script defer src="/assets/f3-reading.js"></script>';
+const reader = '<script defer src="/assets/f3-reading.js?v=2"></script>';
 const home = '<script defer src="/assets/f3-home-editions.js"></script>';
 const reserved = /^(?:admin|login|auth|og|misik_index|misik-extras|sanguo-index|ai-special|misik-cover|sanguo-cover|all-articles)(?:\.html)?$/i;
 
@@ -29,6 +29,7 @@ async function route(context) {
   const rewriter = new HTMLRewriter().on('head', {
     element(head) { head.append(stylesheet + (isHome ? home : reader), {html:true}); },
   });
+  if (!isHome) rewriter.on('script[src="/assets/f3-reading.js"]', {element(script) { script.remove(); }});
   if (isHome) {
     const rows = await latestRows(context.env);
     if (rows.length >= 12) rewriter.on('#recent-grid',{element(el){el.setInnerContent(latestCards(rows),{html:true});}});

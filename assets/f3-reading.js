@@ -11,6 +11,8 @@
   const current = new URL(location.href);
   const edition = current.searchParams.get('edition');
   const body = document.body;
+  const pageReady = document.readyState === 'complete' ? Promise.resolve() :
+    new Promise(resolve => document.addEventListener('DOMContentLoaded', resolve, {once:true}));
 
   function element(tag, text, className) {
     const node = document.createElement(tag);
@@ -127,7 +129,7 @@
 
   function mountTurns(articles) {
     const row = currentArticle(articles);
-    if (!row) return;
+    if (!row || document.querySelector('.f3-page-turn')) return;
     const inEdition = Boolean(Object.hasOwn(editionOrder, edition) && editionOrder[edition].includes(row.slug));
     const context = inEdition ? edition : null;
     const editionRows = context ? editionOrder[context] : [];
@@ -139,24 +141,22 @@
     const back = context ? coverPaths[context] + '#contents' : '/all-articles#entry-' + encodeURIComponent(row.slug);
     const previous = collection[index-1] || (context ? {title:'특집 목차', link:back} : null);
     const next = collection[index+1] || (context ? {title:'뒤표지 · 매니페스토', link:coverPaths[context]+'#back-cover'} : null);
-    const nav = element('nav', undefined, 'f3-page-turn');
+    // Article styles sometimes fix every <nav> to the top of the screen.
+    const nav = element('div', undefined, 'f3-page-turn');
+    nav.setAttribute('role', 'navigation');
     nav.setAttribute('aria-label', context ? '특집 읽는 순서' : '최신순 글 이동');
     const middle = element('a', context ? '특집 목차' : '전체 글', 'f3-turn-list');
     middle.href = back;
     nav.append(turnLink('prev',previous,context), middle, turnLink('next',next,context));
 
-    const shell = document.getElementById('article-wrap');
+    // The engagement script has mounted by DOMContentLoaded. Use the first
+    // end-of-page landmark, even when the article has several body blocks.
+    const boundary = document.querySelector('[data-f3-engagement], footer:not(article footer), .bottom-nav:not(article .bottom-nav)');
+    if (boundary) boundary.before(nav);
+    else body.append(nav);
+
     const legacy = document.getElementById('article-nav');
-    if (shell && legacy) {
-      legacy.after(nav);
-      legacy.hidden = true;
-    } else {
-      const container = document.querySelector('article#article, article, main, .article-inner, .article-body');
-      const footer = document.querySelector('footer');
-      if (container) container.after(nav);
-      else if (footer) footer.before(nav);
-      else body.append(nav);
-    }
+    if (legacy) legacy.hidden = true;
 
     if (context) {
       const heading = document.querySelector('h1');
@@ -176,7 +176,10 @@
       const articles = await fetchOrder();
       if (body.dataset.f3Edition) renderEdition(articles);
       else if (body.hasAttribute('data-f3-archive')) renderArchive(articles);
-      else mountTurns(articles);
+      else {
+        await pageReady;
+        mountTurns(articles);
+      }
     } catch {
       const status = document.getElementById('f3-archive-status') || document.getElementById('f3-edition-status');
       if (status) status.textContent = document.querySelector('#f3-all-articles li') ? '최신 목록을 불러오지 못했습니다. 저장된 목록을 표시합니다.' : '목록을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.';
