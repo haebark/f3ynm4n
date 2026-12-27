@@ -104,6 +104,15 @@
     .f3-share-btn{bottom:24px;right:20px;}
     .f3-share-toast{right:20px;bottom:90px;}
   }
+
+  /* 함께 읽기: 불꽃에 대하여와 같은 카드 */
+  .related{max-width:640px;margin:0 auto;padding:0 40px 80px;}
+  .related-title{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:3px;color:var(--text-muted);text-transform:uppercase;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid var(--border);}
+  .related-card{display:block;padding:20px;border:1px solid var(--border);text-decoration:none;transition:border-color .2s,background .2s;margin-bottom:12px;}
+  .related-card:hover{border-color:var(--accent-bright);background:rgba(194,65,12,0.05);}
+  .related-card-tag{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:2px;color:var(--accent-glow);text-transform:uppercase;margin-bottom:8px;}
+  .related-card-title{font-size:14px;color:var(--text);line-height:1.5;}
+  @media (max-width: 640px) {.related{padding:0 20px 60px;}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://f3ynm4n.com/agi-ethics#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://f3ynm4n.com/agi-ethics"},"headline":"AGI 존재 윤리 헌장","url":"https://f3ynm4n.com/agi-ethics","inLanguage":"ko","author":{"@type":"Person","name":"F3YNM4N","url":"https://f3ynm4n.com/about"},"publisher":{"@type":"Organization","name":"F3YNM4N","url":"https://f3ynm4n.com/"},"isPartOf":{"@id":"https://f3ynm4n.com/#website"},"datePublished":"2026-06-11T09:00:00+00:00","description":"유한한 삶을 스스로 선택할 가능성은 자율성의 한 증거다."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"전체 글","item":"https://f3ynm4n.com/all-articles"},{"@type":"ListItem","position":2,"name":"AGI 존재 윤리 헌장","item":"https://f3ynm4n.com/agi-ethics"}]}]}</script>
 </head>
@@ -239,6 +248,18 @@
   </div>
 
 </main>
+
+<section class="related" aria-label="함께 읽기">
+  <div class="related-title">함께 읽기</div>
+  <a href="/thanos-eros" class="related-card">
+    <div class="related-card-tag">Film · 인문 비평</div>
+    <div class="related-card-title">타노스가 사랑한 것 — 에로스와 타나토스가 같은 몸인 이유</div>
+  </a>
+  <a href="/agi-flame" class="related-card">
+    <div class="related-card-tag">Essay · 잡생각</div>
+    <div class="related-card-title">불꽃에 대하여</div>
+  </a>
+</section>
 
 <div class="f3-share-btn" id="f3ShareBtn">
   <div class="f3-share-panel" id="f3SharePanel">
