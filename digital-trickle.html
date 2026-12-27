@@ -136,7 +136,58 @@ footer{border-top:1px solid var(--border);padding:24px 48px;display:flex;align-i
 }
 </style>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://f3ynm4n.com/digital-trickle#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://f3ynm4n.com/digital-trickle"},"headline":"디지털 낙수효과의 역설","url":"https://f3ynm4n.com/digital-trickle","inLanguage":"ko","author":{"@type":"Person","name":"F3YNM4N","url":"https://f3ynm4n.com/about"},"publisher":{"@type":"Organization","name":"F3YNM4N","url":"https://f3ynm4n.com/"},"isPartOf":{"@id":"https://f3ynm4n.com/#website"},"datePublished":"2026-05-04T07:05:38.508422+00:00","description":"우리는 공짜로 달리고 있다고 생각한다. 틀렸다."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"전체 글","item":"https://f3ynm4n.com/all-articles"},{"@type":"ListItem","position":2,"name":"디지털 낙수효과의 역설","item":"https://f3ynm4n.com/digital-trickle"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://f3ynm4n.com/digital-trickle#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://f3ynm4n.com/digital-trickle"},"headline":"디지털 낙수효과의 역설","url":"https://f3ynm4n.com/digital-trickle","inLanguage":"ko","author":{"@type":"Person","name":"F3YNM4N","url":"https://f3ynm4n.com/about"},"publisher":{"@type":"Organization","name":"F3YNM4N","url":"https://f3ynm4n.com/"},"isPartOf":[{"@id":"https://f3ynm4n.com/#website"},{"@type":"CreativeWorkSeries","name":"편집장의 기록"}],"datePublished":"2026-05-04T07:05:38.508422+00:00","description":"우리는 공짜로 달리고 있다고 생각한다. 틀렸다.","position":1},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"전체 글","item":"https://f3ynm4n.com/all-articles"},{"@type":"ListItem","position":2,"name":"디지털 낙수효과의 역설","item":"https://f3ynm4n.com/digital-trickle"}]}]}</script>
+<style>
+/* Reading order for the editor's records. */
+.editor-records-toc, .editor-records-turn {
+  box-sizing: border-box;
+  width: min(calc(100% - 2rem), 48rem);
+  margin: 1.75rem auto;
+  padding: 1rem;
+  border-block: 1px solid #5d4932;
+  background: #14130f;
+  color: #f5ebdb;
+  font: .875rem/1.55 system-ui, sans-serif;
+}
+.editor-records-title { margin: 0 0 .65rem; color: #e2b370; font-weight: 700; }
+.editor-records-toc ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.editor-records-toc a, .editor-records-toc [aria-current], .editor-records-turn a {
+  display: block;
+  padding: .5rem .6rem;
+  border: 1px solid transparent;
+  color: #f5ebdb;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.editor-records-toc [aria-current] {
+  border-color: #5d4932;
+  background: #2c2418;
+  color: #e2b370;
+}
+.editor-records-toc a:hover, .editor-records-turn a:hover { text-decoration: underline; }
+.editor-records-toc a:focus-visible, .editor-records-turn a:focus-visible {
+  outline: 2px solid #e2b370;
+  outline-offset: 2px;
+}
+.editor-records-turn {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .6rem;
+}
+.editor-records-turn small { display: block; color: #e2b370; }
+.editor-records-turn [rel="next"] { grid-column: 2; text-align: right; }
+@media (max-width: 600px) {
+  .editor-records-toc ol { grid-template-columns: minmax(0, 1fr); }
+  .editor-records-toc, .editor-records-turn { padding: .75rem; }
+}
+</style>
 </head>
 <body>
 
@@ -160,6 +211,17 @@ footer{border-top:1px solid var(--border);padding:24px 48px;display:flex;align-i
   </div>
 </section>
 
+<div class="editor-records-toc" role="navigation" aria-label="편집장의 기록 목차">
+  <div class="editor-records-title">편집장의 기록</div>
+  <ol>
+    <li><span aria-current="page">01 · 디지털 낙수효과의 역설</span></li>
+    <li><a href="/about-feynman">02 · F3YNM4N, 시작하며</a></li>
+    <li><a href="/my-flag">03 · 나의 깃발</a></li>
+    <li><a href="/wave-ready">04 · 파도는 준비된 자에게만 기회다</a></li>
+    <li><a href="/wave-arrived">05 · 100편, 파도가 도착했다</a></li>
+    <li><a href="/medici">06 · 속력보다 방향</a></li>
+  </ol>
+</div>
 <div class="flow">
 
   <!-- 첫 펀치 -->
@@ -254,6 +316,9 @@ footer{border-top:1px solid var(--border);padding:24px 48px;display:flex;align-i
 
 </div>
 
+<div class="editor-records-turn" role="navigation" aria-label="편집장의 기록 이전·다음">
+  <a href="/about-feynman" rel="next"><small>다음 편 →</small>F3YNM4N, 시작하며</a>
+</div>
 <footer>
   <a href="/" class="footer-logo">F3YNM4N</a>
   <span class="footer-meta">Essay · 2026</span>

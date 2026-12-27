@@ -346,7 +346,58 @@
       .bottom-nav { padding: 40px 20px 60px; }
     }
   </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://f3ynm4n.com/wave-ready#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://f3ynm4n.com/wave-ready"},"headline":"파도는 준비된 자에게만 기회다","url":"https://f3ynm4n.com/wave-ready","inLanguage":"ko","author":{"@type":"Person","name":"F3YNM4N","url":"https://f3ynm4n.com/about"},"publisher":{"@type":"Organization","name":"F3YNM4N","url":"https://f3ynm4n.com/"},"isPartOf":{"@id":"https://f3ynm4n.com/#website"},"datePublished":"2026-05-15T00:30:58.19287+00:00","description":"플랫폼이 나를 원하지 않는다면, 내가 플랫폼을 만들면 된다. 기회와 준비에 대하여."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"전체 글","item":"https://f3ynm4n.com/all-articles"},{"@type":"ListItem","position":2,"name":"파도는 준비된 자에게만 기회다","item":"https://f3ynm4n.com/wave-ready"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://f3ynm4n.com/wave-ready#article","mainEntityOfPage":{"@type":"WebPage","@id":"https://f3ynm4n.com/wave-ready"},"headline":"파도는 준비된 자에게만 기회다","url":"https://f3ynm4n.com/wave-ready","inLanguage":"ko","author":{"@type":"Person","name":"F3YNM4N","url":"https://f3ynm4n.com/about"},"publisher":{"@type":"Organization","name":"F3YNM4N","url":"https://f3ynm4n.com/"},"isPartOf":[{"@id":"https://f3ynm4n.com/#website"},{"@type":"CreativeWorkSeries","name":"편집장의 기록"}],"datePublished":"2026-05-15T00:30:58.19287+00:00","description":"플랫폼이 나를 원하지 않는다면, 내가 플랫폼을 만들면 된다. 기회와 준비에 대하여.","position":4},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"전체 글","item":"https://f3ynm4n.com/all-articles"},{"@type":"ListItem","position":2,"name":"파도는 준비된 자에게만 기회다","item":"https://f3ynm4n.com/wave-ready"}]}]}</script>
+<style>
+/* Reading order for the editor's records. */
+.editor-records-toc, .editor-records-turn {
+  box-sizing: border-box;
+  width: min(calc(100% - 2rem), 48rem);
+  margin: 1.75rem auto;
+  padding: 1rem;
+  border-block: 1px solid #5d4932;
+  background: #14130f;
+  color: #f5ebdb;
+  font: .875rem/1.55 system-ui, sans-serif;
+}
+.editor-records-title { margin: 0 0 .65rem; color: #e2b370; font-weight: 700; }
+.editor-records-toc ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.editor-records-toc a, .editor-records-toc [aria-current], .editor-records-turn a {
+  display: block;
+  padding: .5rem .6rem;
+  border: 1px solid transparent;
+  color: #f5ebdb;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.editor-records-toc [aria-current] {
+  border-color: #5d4932;
+  background: #2c2418;
+  color: #e2b370;
+}
+.editor-records-toc a:hover, .editor-records-turn a:hover { text-decoration: underline; }
+.editor-records-toc a:focus-visible, .editor-records-turn a:focus-visible {
+  outline: 2px solid #e2b370;
+  outline-offset: 2px;
+}
+.editor-records-turn {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .6rem;
+}
+.editor-records-turn small { display: block; color: #e2b370; }
+.editor-records-turn [rel="next"] { grid-column: 2; text-align: right; }
+@media (max-width: 600px) {
+  .editor-records-toc ol { grid-template-columns: minmax(0, 1fr); }
+  .editor-records-toc, .editor-records-turn { padding: .75rem; }
+}
+</style>
 </head>
 
 <body>
@@ -381,6 +432,17 @@
   </section>
 
   <!-- ARTICLE -->
+<div class="editor-records-toc" role="navigation" aria-label="편집장의 기록 목차">
+  <div class="editor-records-title">편집장의 기록</div>
+  <ol>
+    <li><a href="/digital-trickle">01 · 디지털 낙수효과의 역설</a></li>
+    <li><a href="/about-feynman">02 · F3YNM4N, 시작하며</a></li>
+    <li><a href="/my-flag">03 · 나의 깃발</a></li>
+    <li><span aria-current="page">04 · 파도는 준비된 자에게만 기회다</span></li>
+    <li><a href="/wave-arrived">05 · 100편, 파도가 도착했다</a></li>
+    <li><a href="/medici">06 · 속력보다 방향</a></li>
+  </ol>
+</div>
   <article class="article-wrap">
 
     <!-- 오프닝 -->
@@ -466,6 +528,10 @@
   </article>
 
   <!-- 하단 네비 -->
+<div class="editor-records-turn" role="navigation" aria-label="편집장의 기록 이전·다음">
+  <a href="/my-flag" rel="prev"><small>← 이전 편</small>나의 깃발</a>
+  <a href="/wave-arrived" rel="next"><small>다음 편 →</small>100편, 파도가 도착했다</a>
+</div>
   <div class="bottom-nav">
     <a href="/">← 목록으로</a>
     <a href="/">F3YNM4N</a>
